@@ -1,0 +1,68 @@
+{
+  "title": "Product",
+  "sections": [
+    {
+      "id": "details",
+      "type": "product_details",
+      "props": {
+        "show_attributes": "hide",
+        "points": [],
+        "details": []
+      }
+    },
+    {
+      "id": "upgrade",
+      "type": "dense_grid",
+      "props": {
+        "heading": "Upgrade to",
+        "link_label": "",
+        "products": {
+          "from": "up_sells",
+          "limit": 4
+        },
+        "layout": "list",
+        "columns": "4"
+      }
+    },
+    {
+      "id": "volume",
+      "type": "volume_prices",
+      "props": {}
+    },
+    {
+      "id": "specs",
+      "type": "spec_table",
+      "props": {
+        "columns": "two"
+      }
+    },
+    {
+      "id": "frequently-added",
+      "type": "dense_grid",
+      "props": {
+        "heading": "Frequently bought with",
+        "link_label": "",
+        "products": {
+          "from": "cross_sells",
+          "limit": 6
+        },
+        "columns": "6",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "related",
+      "type": "dense_grid",
+      "props": {
+        "heading": "Related products",
+        "link_label": "View all",
+        "link_href": "/products",
+        "products": {
+          "from": "related",
+          "limit": 6
+        },
+        "columns": "6"
+      }
+    }
+  ]
+}

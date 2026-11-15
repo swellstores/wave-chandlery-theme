@@ -1,0 +1,3034 @@
+{
+  "format": 1,
+  "theme": "theme-catalog",
+  "store": {
+    "name": "Ohmstead",
+    "tagline": "Home and tech supplies, well stocked.",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "help@ohmstead.example",
+    "phone": "+1 614-555-0142",
+    "address": {
+      "address1": "1180 Foundry Row",
+      "city": "Columbus",
+      "state": "OH",
+      "zip": "43215",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA"
+    ],
+    "voice": "Plainspoken and precise, like the best counter at a good hardware store: specs first, no hype, and a short aside where it saves the shopper a mistake (which bulb base, which charger wattage). Warm but brief. Numerals and units (9 W, 2700 K, 1.7 L). No exclamation marks.",
+    "policies": {
+      "refund": "Changed your mind? Return anything unused in its original packaging within 60 days for a full refund to your original payment method. Opened bulbs, batteries, filters and descaler can only come back if they are faulty. Faulty items are covered for their full warranty: we send the replacement first, with a prepaid label for the old one. To start a return, email help@ohmstead.example with your order number. Refunds go out within 3 business days of the return reaching our warehouse.",
+      "shipping": "We ship to the United States and Canada from our warehouse in Columbus, Ohio. Orders placed by 2 pm ET on a business day leave the same day. US standard (3 to 5 business days) is $5.95, free on orders over $49. US express (1 to 2 business days) is $14.95. Canada standard (5 to 8 business days) is $12.95, free on orders over $99, with duties and taxes collected at checkout so nothing is due on delivery. Floor lamps and other large items ship by ground in their own box.",
+      "privacy": "Ohmstead collects only what it needs to run your orders: your name, contact details, shipping and billing addresses and what you buy. Payments are handled by our payment provider; we never see or store full card numbers. We email you order updates and, only if you sign up, our newsletter, which you can leave in one click. We do not sell personal information. Site analytics are aggregated and do not identify you. To see, correct or delete what we hold about you, email help@ohmstead.example and we will reply within 30 days.",
+      "terms": "These terms cover purchases from Ohmstead Supply Co. of Columbus, Ohio. Prices are in US dollars; volume prices apply automatically in the cart. If an item was listed at an obviously wrong price we may cancel the order and refund it in full. Warranties come from each maker and are listed on the product page. Electrical products are rated for 120 V North American outlets, and using them elsewhere voids the warranty. These terms are governed by the laws of the State of Ohio."
+    },
+    "shipping": {
+      "name": "Standard shipping",
+      "price": 5.95,
+      "free_over": 49
+    }
+  },
+  "art_direction": "Clean commercial product photography for a home and tech supplier. Products: shot on a pure white seamless background, soft even high-key studio light with a gentle grey contact shadow, the product centred and filling about 70 percent of the frame, crisp focus, true-to-life colour, an 85 mm lens look at eye level or a slight three-quarter angle. Materials read clearly: matte plastics, brushed and anodised aluminium, braided nylon, light oak, linen, ceramic. Palette: white, cool greys and graphite, with an occasional deep cobalt blue accent and a touch of warm brass. Room and lifestyle shots: bright modern North American homes, daylight from a window, white walls, light oak and pale grey furniture, uncluttered and calm, a 35 mm lens look with gentle depth of field, no people (at most a hand, no faces). Avoid: any text, letters, numbers, logos, brand marks, printed labels, packaging graphics, watermarks, screens showing content (screens off or dark), tangled cables, clutter, oversaturated colour, a CGI or illustrated look.",
+  "attributes": [
+    {
+      "id": "brand",
+      "name": "Brand",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Ohmstead",
+        "Wickmoor",
+        "Fenmoor",
+        "Quillfield",
+        "Mirrowby"
+      ]
+    },
+    {
+      "id": "wattage",
+      "name": "Wattage",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "9 W",
+        "11 W",
+        "4.5 W",
+        "9.5 W",
+        "8 W",
+        "10 W lamp, 15 W charger",
+        "12 W",
+        "20 W",
+        "65 W",
+        "15 W",
+        "15 W + 5 W + 3 W",
+        "100 W",
+        "18 W",
+        "1,875 W",
+        "1,800 W",
+        "Up to 150 W LED",
+        "1,200 W",
+        "1,500 W",
+        "150 W",
+        "2 × 40 W",
+        "5 W",
+        "60 W"
+      ]
+    },
+    {
+      "id": "colour",
+      "name": "Colour",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Matte Black",
+        "Warm White",
+        "Brushed Brass",
+        "Graphite",
+        "Natural Linen",
+        "Charcoal Linen",
+        "White",
+        "Sand",
+        "Cobalt",
+        "Stone",
+        "Brushed Steel",
+        "Walnut",
+        "Black Ash",
+        "Black"
+      ]
+    },
+    {
+      "id": "material",
+      "name": "Material",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Polycarbonate",
+        "Glass",
+        "Aluminium",
+        "Steel",
+        "Linen",
+        "Oak",
+        "Marble",
+        "Fabric",
+        "Silicone",
+        "Braided nylon",
+        "NiMH",
+        "Stainless steel",
+        "Activated carbon",
+        "Citric acid, food-safe",
+        "Wood veneer",
+        "Vegan leather"
+      ]
+    },
+    {
+      "id": "size",
+      "name": "Size",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "A19",
+        "BR30",
+        "G25",
+        "Medium",
+        "Large",
+        "Compact",
+        "1 m",
+        "2 m",
+        "For cables up to 6 mm",
+        "AA",
+        "AA and AAA",
+        "Slim",
+        "1.8 m cord",
+        "Mini, leaves the second outlet free",
+        "Single gang",
+        "45 mm across",
+        "50 mm across",
+        "0.9 L",
+        "1.7 L",
+        "40 grind settings",
+        "Standard",
+        "Bookshelf",
+        "Pocket",
+        "60 cm wide",
+        "Over-ear"
+      ]
+    },
+    {
+      "id": "lumens",
+      "name": "Brightness",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "colour_temperature",
+      "name": "Colour temperature",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "dimmable",
+      "name": "Dimmable",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "connector",
+      "name": "Ports and connectors",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "connectivity",
+      "name": "Connectivity",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "capacity",
+      "name": "Capacity",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "battery_life",
+      "name": "Battery life",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "lifetime",
+      "name": "Rated life",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "dimensions",
+      "name": "Dimensions",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "weight",
+      "name": "Weight",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "warranty",
+      "name": "Warranty",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "lighting",
+      "name": "Lighting",
+      "description": "Bulbs, lamps and smart lighting, with volume prices on every bulb.",
+      "parent": null,
+      "image": {
+        "alt": "A frosted A19 LED bulb, an amber globe filament bulb and a black arched desk lamp",
+        "prompt": "a tidy cluster of lighting products: a frosted A19 LED bulb, a clear globe filament bulb with amber glass and a small matte black arched desk lamp",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "bulbs",
+      "name": "Bulbs",
+      "description": "LED and smart bulbs for every fitting, sold singly with lower prices by the pack.",
+      "parent": "lighting",
+      "image": {
+        "from_product": "g25-globe-filament-bulb"
+      }
+    },
+    {
+      "slug": "led-bulbs",
+      "name": "LED bulbs",
+      "description": "Warm, dimmable LED bulbs that replace incandescents at a fraction of the power.",
+      "parent": "bulbs",
+      "image": {
+        "from_product": "a19-led-bulb-60w-equivalent"
+      }
+    },
+    {
+      "slug": "smart-bulbs",
+      "name": "Smart bulbs",
+      "description": "Colour and tunable-white bulbs that work with Matter, no hub needed.",
+      "parent": "bulbs",
+      "image": {
+        "from_product": "smart-colour-bulb-a19"
+      }
+    },
+    {
+      "slug": "lamps",
+      "name": "Lamps",
+      "description": "Desk, task and floor lamps with integrated LEDs or standard E26 fittings.",
+      "parent": "lighting",
+      "image": {
+        "from_product": "column-floor-lamp-linen"
+      }
+    },
+    {
+      "slug": "desk-lamps",
+      "name": "Desk lamps",
+      "description": "Glare-free task light for desks and workbenches.",
+      "parent": "lamps",
+      "image": {
+        "from_product": "arc-led-desk-lamp"
+      }
+    },
+    {
+      "slug": "floor-lamps",
+      "name": "Floor lamps",
+      "description": "Reading and room light that stands on its own.",
+      "parent": "lamps",
+      "image": {
+        "from_product": "reach-arc-floor-lamp"
+      }
+    },
+    {
+      "slug": "power",
+      "name": "Power & charging",
+      "description": "Chargers, cables, batteries and surge protection, rated and tested.",
+      "parent": null,
+      "image": {
+        "alt": "A GaN wall charger, a braided USB-C cable and a slim power bank, all graphite",
+        "prompt": "a tidy cluster of charging products: a matte graphite GaN wall charger, a neatly coiled graphite braided USB-C cable and a slim graphite power bank",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "chargers",
+      "name": "Chargers",
+      "description": "Wall and wireless chargers from 15 W to 65 W.",
+      "parent": "power",
+      "image": {
+        "from_product": "gan-charger-65w-3-port"
+      }
+    },
+    {
+      "slug": "wall-chargers",
+      "name": "Wall chargers",
+      "description": "USB-C Power Delivery chargers for phones, tablets and laptops.",
+      "parent": "chargers",
+      "image": {
+        "from_product": "usb-c-charger-20w"
+      }
+    },
+    {
+      "slug": "wireless-chargers",
+      "name": "Wireless chargers",
+      "description": "Pads and stands that charge without a cable.",
+      "parent": "chargers",
+      "image": {
+        "from_product": "wireless-charging-stand-3-in-1"
+      }
+    },
+    {
+      "slug": "cables",
+      "name": "Cables",
+      "description": "Braided cables and the clips that keep them tidy.",
+      "parent": "power",
+      "image": {
+        "from_product": "usb-c-to-usb-c-cable-braided"
+      }
+    },
+    {
+      "slug": "batteries",
+      "name": "Batteries",
+      "description": "Rechargeable batteries, chargers and power banks.",
+      "parent": "power",
+      "image": {
+        "from_product": "rechargeable-aa-battery-2500mah"
+      }
+    },
+    {
+      "slug": "power-strips",
+      "name": "Power strips",
+      "description": "Surge protection with USB-C built in.",
+      "parent": "power",
+      "image": {
+        "from_product": "surge-protector-6-outlet-usb-c"
+      }
+    },
+    {
+      "slug": "smart-home",
+      "name": "Smart home",
+      "description": "Plugs, switches and sensors that work with Matter, no hub needed.",
+      "parent": null,
+      "image": {
+        "alt": "A smart plug, a round motion sensor and a smart dimmer switch, all white",
+        "prompt": "a tidy cluster of smart home devices: a compact white smart plug, a small round white motion sensor and a slim white smart dimmer switch on its wall plate",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "plugs-switches",
+      "name": "Plugs & switches",
+      "description": "Make any lamp or fitting smart in a few minutes.",
+      "parent": "smart-home",
+      "image": {
+        "from_product": "smart-plug-mini"
+      }
+    },
+    {
+      "slug": "sensors",
+      "name": "Sensors",
+      "description": "Motion and leak sensors with years of battery life.",
+      "parent": "smart-home",
+      "image": {
+        "from_product": "motion-sensor"
+      }
+    },
+    {
+      "slug": "kitchen",
+      "name": "Kitchen",
+      "description": "Kettles, grinders and the filters and descaler that keep them running.",
+      "parent": null,
+      "image": {
+        "alt": "A matte black gooseneck kettle and conical burr grinder with a few coffee beans",
+        "prompt": "a matte black electric gooseneck kettle and a matte black conical burr coffee grinder side by side, a few roasted coffee beans in front",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "small-appliances",
+      "name": "Small appliances",
+      "description": "Kettles and grinders built to be repaired, not replaced.",
+      "parent": "kitchen",
+      "image": {
+        "from_product": "gooseneck-kettle-variable-temperature"
+      }
+    },
+    {
+      "slug": "kettles",
+      "name": "Kettles",
+      "description": "Fast jug kettles and precise gooseneck kettles.",
+      "parent": "small-appliances",
+      "image": {
+        "from_product": "electric-kettle-1-7l"
+      }
+    },
+    {
+      "slug": "coffee",
+      "name": "Coffee",
+      "description": "Grinders for pour-over, espresso and everything between.",
+      "parent": "small-appliances",
+      "image": {
+        "from_product": "conical-burr-grinder"
+      }
+    },
+    {
+      "slug": "filters-refills",
+      "name": "Filters & refills",
+      "description": "Water filters and descaler, cheaper by the pack or on a schedule.",
+      "parent": "kitchen",
+      "image": {
+        "from_product": "pitcher-filter-cartridge"
+      }
+    },
+    {
+      "slug": "audio",
+      "name": "Audio",
+      "description": "Speakers and headphones tuned for small rooms and long listening.",
+      "parent": null,
+      "image": {
+        "alt": "A walnut bookshelf speaker, graphite over-ear headphones and a portable speaker",
+        "prompt": "a tidy cluster of audio products: a walnut-veneer bookshelf speaker with a grey fabric grille, graphite over-ear headphones and a small graphite fabric portable speaker",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "speakers",
+      "name": "Speakers",
+      "description": "Bookshelf, portable and soundbar speakers.",
+      "parent": "audio",
+      "image": {
+        "from_product": "powered-bookshelf-speakers"
+      }
+    },
+    {
+      "slug": "headphones",
+      "name": "Headphones",
+      "description": "Wireless headphones with all-day battery life.",
+      "parent": "audio",
+      "image": {
+        "from_product": "over-ear-wireless-headphones"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "a19-led-bulb-60w-equivalent",
+      "name": "A19 LED Bulb, 60 W Equivalent",
+      "description_html": "<p>The everyday bulb, done properly: a warm 2700 K glow that matches the incandescent it replaces, for a sixth of the power.</p><h3>Highlights</h3><ul><li>800 lumens from 9 W</li><li>Dims smoothly to 10% on LED-rated dimmers</li><li>Full brightness the instant you switch it on</li><li>Rated for 15,000 hours, about 13 years at 3 hours a day</li></ul><h3>Good to know</h3><p>The price drops automatically at 6 and 24 bulbs, so a whole room costs less per bulb.</p>",
+      "price": 4.5,
+      "sale_price": null,
+      "categories": [
+        "led-bulbs",
+        "bulbs",
+        "lighting"
+      ],
+      "tags": [
+        "bulbs",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "9 W",
+        "size": "A19",
+        "material": "Polycarbonate",
+        "lumens": "800 lm",
+        "colour_temperature": "2700 K, warm white",
+        "base": "E26 medium",
+        "dimmable": "Yes, to 10%",
+        "lifetime": "15,000 hours",
+        "warranty": "3 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 840,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 3.95
+        },
+        {
+          "min": 24,
+          "price": 3.4
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [
+        "smart-colour-bulb-a19"
+      ],
+      "cross_sells": [
+        {
+          "product": "smart-dimmer-switch",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a single frosted A19 LED light bulb with a white base collar and a silver screw base, standing upright, three-quarter view",
+          "alt": "Frosted A19 LED bulb",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "a frosted bulb glowing warm in a simple white ceramic pendant above a light oak dining table at dusk",
+          "alt": "The A19 bulb glowing warm above a dining table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "br30-led-flood-bulb",
+      "name": "BR30 LED Flood Bulb, Dimmable",
+      "description_html": "<p>A wide, even flood for recessed cans and track heads. The frosted face hides the LEDs, so there are no hot spots on the floor below.</p><h3>Highlights</h3><ul><li>850 lumens from 11 W, replaces a 65 W flood</li><li>110-degree beam for kitchens and hallways</li><li>Dims to 5% without flicker on LED-rated dimmers</li><li>Damp-rated for bathrooms and covered porches</li></ul>",
+      "price": 6.9,
+      "sale_price": null,
+      "categories": [
+        "led-bulbs",
+        "bulbs",
+        "lighting"
+      ],
+      "tags": [
+        "bulbs"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "11 W",
+        "size": "BR30",
+        "material": "Polycarbonate",
+        "lumens": "850 lm",
+        "colour_temperature": "3000 K, soft white",
+        "base": "E26 medium",
+        "dimmable": "Yes, to 5%",
+        "lifetime": "25,000 hours",
+        "warranty": "3 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 520,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 6.1
+        },
+        {
+          "min": 24,
+          "price": 5.4
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "smart-dimmer-switch",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a BR30 LED flood bulb with a wide frosted white dome face and a white ribbed body, silver screw base, three-quarter view",
+          "alt": "BR30 LED flood bulb",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "g25-globe-filament-bulb",
+      "name": "G25 Globe Filament Bulb",
+      "description_html": "<p>A clear globe with looping LED filaments and amber-tinted glass, made to be seen in bare pendants and vanity lights.</p><h3>Highlights</h3><ul><li>A candle-warm 2200 K glow</li><li>450 lumens from 4.5 W, like a 40 W incandescent</li><li>Hand-finished amber glass</li><li>Dims smoothly with LED-rated dimmers</li></ul>",
+      "price": 8.5,
+      "sale_price": 6.8,
+      "categories": [
+        "led-bulbs",
+        "bulbs",
+        "lighting"
+      ],
+      "tags": [
+        "bulbs",
+        "sale"
+      ],
+      "attributes": {
+        "brand": "Wickmoor",
+        "wattage": "4.5 W",
+        "size": "G25",
+        "material": "Glass",
+        "lumens": "450 lm",
+        "colour_temperature": "2200 K, amber",
+        "base": "E26 medium",
+        "dimmable": "Yes, to 10%",
+        "lifetime": "15,000 hours",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 310,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "smart-dimmer-switch",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a clear amber-tinted glass G25 globe bulb with fine LED filaments in a looping pattern and a brass screw base",
+          "alt": "G25 globe filament bulb",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "three clear globe filament bulbs glowing amber, hanging at different heights on black fabric cords against a soft grey wall",
+          "alt": "Three globe bulbs glowing on pendant cords",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smart-colour-bulb-a19",
+      "name": "Smart Colour Bulb A19",
+      "description_html": "<p>Tunable white from candlelight to daylight, and any colour you like. It joins your home over Matter, so it works with the assistant you already use.</p><h3>Highlights</h3><ul><li>No hub or bridge needed</li><li>Schedules, scenes and a slow sunrise wake-up</li><li>Remembers its last setting after a power cut</li><li>Works with any Matter controller</li></ul>",
+      "price": 19,
+      "sale_price": 15,
+      "categories": [
+        "smart-bulbs",
+        "bulbs",
+        "lighting"
+      ],
+      "tags": [
+        "bulbs",
+        "smart",
+        "sale"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "wattage": "9.5 W",
+        "size": "A19",
+        "material": "Polycarbonate",
+        "lumens": "800 lm",
+        "colour_temperature": "2000 to 6500 K, plus 16 million colours",
+        "base": "E26 medium",
+        "dimmable": "Yes, in the app or by voice",
+        "connectivity": "Wi-Fi 2.4 GHz, Bluetooth LE, Matter",
+        "lifetime": "25,000 hours",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 260,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "smart-lighting-starter-kit"
+      ],
+      "cross_sells": [
+        {
+          "product": "smart-dimmer-switch",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a frosted white A19 smart bulb with a matte white body, glowing a soft cobalt blue, three-quarter view",
+          "alt": "Smart colour bulb glowing blue",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smart-lighting-starter-kit",
+      "name": "Smart Lighting Starter Kit",
+      "description_html": "<p>Three Smart Colour Bulbs and a Smart Dimmer Switch: everything to make one room smart, for less than the parts on their own.</p><h3>Highlights</h3><ul><li>Three A19 colour bulbs for lamps and ceiling fittings</li><li>A wall dimmer that controls them all, even when the bulbs are switched off in the app</li><li>Set up in about ten minutes with any Matter controller</li></ul><h3>In the box</h3><ul><li>3 × Smart Colour Bulb A19</li><li>1 × Smart Dimmer Switch with wall plate and screws</li></ul>",
+      "price": 69,
+      "sale_price": null,
+      "categories": [
+        "smart-bulbs",
+        "bulbs",
+        "lighting"
+      ],
+      "tags": [
+        "smart",
+        "kit"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "connectivity": "Wi-Fi 2.4 GHz, Matter",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "smart-colour-bulb-a19",
+          "quantity": 3
+        },
+        {
+          "product": "smart-dimmer-switch",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "three white smart A19 bulbs standing in a neat row beside a slim white smart wall dimmer switch with a single wide rocker",
+          "alt": "Three smart bulbs and a dimmer switch",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "arc-led-desk-lamp",
+      "name": "Arc LED Desk Lamp",
+      "description_html": "<p>One clean arc of aluminium with a wide, glare-free light head. Touch the base to dim; hold it to move from warm to cool.</p><h3>Highlights</h3><ul><li>Even light across a 60 cm desk, no hot spot</li><li>Five brightness and five colour steps, remembered when you switch off</li><li>Weighted base, no clamp needed</li><li>Integrated LED rated for 50,000 hours</li></ul>",
+      "price": 89,
+      "sale_price": null,
+      "categories": [
+        "desk-lamps",
+        "lamps",
+        "lighting"
+      ],
+      "tags": [
+        "lamps",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Wickmoor",
+        "wattage": "8 W",
+        "colour": [
+          "Matte Black",
+          "Warm White",
+          "Brushed Brass"
+        ],
+        "material": "Aluminium",
+        "size": "Medium",
+        "lumens": "520 lm",
+        "colour_temperature": "2700 to 5000 K, adjustable",
+        "dimmable": "Yes, touch dimmer with memory",
+        "dimensions": "Height 44 cm, reach 38 cm",
+        "weight": "1.6 kg",
+        "warranty": "3 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Matte Black",
+              "price": 0,
+              "color": "#1f2226"
+            },
+            {
+              "name": "Warm White",
+              "price": 0,
+              "color": "#ece8df"
+            },
+            {
+              "name": "Brushed Brass",
+              "price": 10,
+              "color": "#b08d57"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 140,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "pivot-task-lamp-wireless-charging"
+      ],
+      "cross_sells": [
+        {
+          "product": "wireless-charging-pad-15w",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a slim arched LED desk lamp in matte black aluminium with a thin curved arm and a round weighted base, side view",
+          "alt": "Arc LED desk lamp in matte black",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "a matte black arched desk lamp switched on over a light oak desk with a closed notebook and a ceramic mug, daylight from a window",
+          "alt": "The arc lamp on a desk",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pivot-task-lamp-wireless-charging",
+      "name": "Pivot Task Lamp with Wireless Charging",
+      "description_html": "<p>A two-joint task lamp whose base is also a 15 W wireless charger, so the desk keeps one cable instead of three.</p><h3>Highlights</h3><ul><li>Two joints and a rotating head put light exactly where you work</li><li>Qi wireless charging in the base, plus a USB-A port</li><li>Auto-off after 4 hours if you forget</li></ul>",
+      "price": 129,
+      "sale_price": null,
+      "categories": [
+        "desk-lamps",
+        "lamps",
+        "lighting"
+      ],
+      "tags": [
+        "lamps",
+        "new"
+      ],
+      "attributes": {
+        "brand": "Wickmoor",
+        "wattage": "10 W lamp, 15 W charger",
+        "colour": "Graphite",
+        "material": [
+          "Aluminium",
+          "Steel"
+        ],
+        "size": "Medium",
+        "lumens": "600 lm",
+        "colour_temperature": "2700 to 6000 K, adjustable",
+        "dimmable": "Yes",
+        "connector": "USB-A port in the base",
+        "dimensions": "Height 48 cm, reach 45 cm",
+        "weight": "2.1 kg",
+        "warranty": "3 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 45,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "usb-c-to-usb-c-cable-braided",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a graphite grey articulated task lamp with a two-joint arm and a square base whose top is a flat wireless charging surface, three-quarter view",
+          "alt": "Pivot task lamp with a charging base",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "column-floor-lamp-linen",
+      "name": "Column Floor Lamp, Linen Shade",
+      "description_html": "<p>A solid oak column, a heavy steel base and a hand-sewn linen drum. It takes any standard bulb; we suggest a warm 800 lm LED.</p><h3>Highlights</h3><ul><li>Solid oak, oiled by hand</li><li>Foot switch on the cord</li><li>Takes one E26 bulb up to 100 W equivalent</li></ul><h3>Good to know</h3><p>The bulb is not included. Most customers add an A19 LED Bulb.</p>",
+      "price": 189,
+      "sale_price": null,
+      "categories": [
+        "floor-lamps",
+        "lamps",
+        "lighting"
+      ],
+      "tags": [
+        "lamps"
+      ],
+      "attributes": {
+        "brand": "Wickmoor",
+        "colour": [
+          "Natural Linen",
+          "Charcoal Linen"
+        ],
+        "material": [
+          "Linen",
+          "Oak",
+          "Steel"
+        ],
+        "size": "Large",
+        "base": "E26 medium, bulb not included",
+        "dimensions": "Height 152 cm, shade 40 cm across",
+        "weight": "6.2 kg",
+        "warranty": "3 years"
+      },
+      "options": [
+        {
+          "name": "Shade",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural Linen",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Charcoal Linen",
+              "price": 0,
+              "color": "#3d3f42"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 3,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "a19-led-bulb-60w-equivalent",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a tall floor lamp with a slim solid oak column, a round black steel base and a natural linen drum shade, front view",
+          "alt": "Column floor lamp with a linen shade",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "an oak and linen floor lamp glowing beside a pale grey sofa in a bright, airy living room with white walls",
+          "alt": "The floor lamp in a living room",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "reach-arc-floor-lamp",
+      "name": "Reach Arc Floor Lamp",
+      "description_html": "<p>A long steel arc on a white marble base that puts light over a sofa or a reading chair from well outside the seating.</p><h3>Highlights</h3><ul><li>120 cm reach over a sofa or table</li><li>Integrated LED, dimmable on the cord</li><li>Solid marble base, no wall fixing</li></ul>",
+      "price": 249,
+      "sale_price": null,
+      "categories": [
+        "floor-lamps",
+        "lamps",
+        "lighting"
+      ],
+      "tags": [
+        "lamps"
+      ],
+      "attributes": {
+        "brand": "Wickmoor",
+        "wattage": "12 W",
+        "colour": "Matte Black",
+        "material": [
+          "Steel",
+          "Marble"
+        ],
+        "size": "Large",
+        "lumens": "900 lm",
+        "colour_temperature": "3000 K, soft white",
+        "dimmable": "Yes, inline dimmer",
+        "dimensions": "Height 190 cm, reach 120 cm",
+        "weight": "14 kg",
+        "warranty": "3 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a tall arc floor lamp in matte black steel with a long sweeping curve, a dome shade and a round white marble base, side view",
+          "alt": "Reach arc floor lamp",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "usb-c-charger-20w",
+      "name": "20 W USB-C Charger",
+      "description_html": "<p>Fast-charges a phone to about 50% in 30 minutes, and folds flat for a bag.</p><h3>Highlights</h3><ul><li>20 W USB-C Power Delivery and PPS</li><li>Folding prongs</li><li>Charges tablets and earbuds too</li></ul>",
+      "price": 15,
+      "sale_price": null,
+      "categories": [
+        "wall-chargers",
+        "chargers",
+        "power"
+      ],
+      "tags": [
+        "chargers"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "20 W",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "Compact",
+        "connector": "1 × USB-C, Power Delivery 3.0",
+        "dimensions": "33 × 33 × 30 mm",
+        "weight": "32 g",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 900,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 5,
+          "price": 13
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [
+        "gan-charger-65w-3-port"
+      ],
+      "cross_sells": [
+        {
+          "product": "usb-c-to-usb-c-cable-braided",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a small compact white cube USB-C wall charger with folding plug prongs, one USB-C port facing the camera",
+          "alt": "20 W USB-C charger",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gan-charger-65w-3-port",
+      "name": "65 W GaN Charger, 3 Ports",
+      "description_html": "<p>One charger for a laptop, a phone and earbuds at once. Gallium nitride parts keep it small and cool.</p><h3>Highlights</h3><ul><li>65 W from one port, enough for most 13 and 14 inch laptops</li><li>Shares power across three devices automatically</li><li>About half the size of a typical laptop brick</li></ul><h3>Good to know</h3><p>Charging a laptop at full speed needs a cable rated for 60 W or more, like our Braided USB-C Cable.</p>",
+      "price": 49,
+      "sale_price": 39,
+      "categories": [
+        "wall-chargers",
+        "chargers",
+        "power"
+      ],
+      "tags": [
+        "chargers",
+        "sale",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "65 W",
+        "colour": "Graphite",
+        "material": "Polycarbonate",
+        "size": "Compact",
+        "connector": "2 × USB-C, 1 × USB-A",
+        "dimensions": "58 × 34 × 30 mm",
+        "weight": "110 g",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 230,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "usb-c-to-usb-c-cable-braided",
+          "discount_percent": null
+        },
+        {
+          "product": "surge-protector-6-outlet-usb-c",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a compact matte graphite GaN wall charger with three ports in a vertical row on its face and folding prongs, three-quarter view",
+          "alt": "65 W GaN charger with three ports",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wireless-charging-pad-15w",
+      "name": "15 W Wireless Charging Pad",
+      "description_html": "<p>A low fabric-topped pad that charges through most cases up to 5 mm thick.</p><h3>Highlights</h3><ul><li>Qi2-compatible 15 W charging</li><li>Soft-glow status light that dims at night</li><li>Non-slip base</li></ul><h3>In the box</h3><ul><li>Charging pad</li><li>1 m USB-C cable</li></ul><h3>Good to know</h3><p>Needs a 20 W USB-C charger for full speed.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "wireless-chargers",
+        "chargers",
+        "power"
+      ],
+      "tags": [
+        "chargers"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "15 W",
+        "colour": "Graphite",
+        "material": [
+          "Fabric",
+          "Aluminium"
+        ],
+        "size": "Compact",
+        "connector": "USB-C input, 1 m cable included",
+        "dimensions": "100 mm across, 9 mm thick",
+        "weight": "85 g",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 410,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "wireless-charging-stand-3-in-1"
+      ],
+      "cross_sells": [
+        {
+          "product": "usb-c-charger-20w",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a round flat wireless charging pad with a graphite grey woven fabric top and a thin aluminium rim",
+          "alt": "15 W wireless charging pad",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wireless-charging-stand-3-in-1",
+      "name": "3-in-1 Wireless Charging Stand",
+      "description_html": "<p>A phone, a watch and earbuds charged overnight from one plug, on a stand that looks at home on a bedside table.</p><h3>Highlights</h3><ul><li>Upright phone pad, portrait or landscape</li><li>Raised watch puck and an earbud pad in the base</li><li>Weighted aluminium, lifts off one-handed</li></ul><h3>In the box</h3><ul><li>Charging stand</li><li>30 W USB-C adapter</li><li>1.5 m USB-C cable</li></ul>",
+      "price": 79,
+      "sale_price": null,
+      "categories": [
+        "wireless-chargers",
+        "chargers",
+        "power"
+      ],
+      "tags": [
+        "chargers",
+        "new"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "15 W + 5 W + 3 W",
+        "colour": [
+          "Graphite",
+          "Sand"
+        ],
+        "material": [
+          "Aluminium",
+          "Silicone"
+        ],
+        "size": "Medium",
+        "connector": "USB-C input, 30 W adapter included",
+        "dimensions": "160 × 100 × 155 mm",
+        "weight": "420 g",
+        "warranty": "2 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Graphite",
+              "price": 0,
+              "color": "#3a3d42"
+            },
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8cdb8"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 120,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a sleek aluminium charging stand with an upright pad for a phone, a small raised puck for a watch and a flat base pad for earbuds, graphite finish, no devices on it",
+          "alt": "3-in-1 wireless charging stand in graphite",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "a sand-coloured three-in-one charging stand on a white bedside table next to a small linen-shaded lamp, soft morning light",
+          "alt": "The charging stand on a bedside table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "usb-c-to-usb-c-cable-braided",
+      "name": "Braided USB-C to USB-C Cable",
+      "description_html": "<p>A double-braided cable rated for 100 W, so it charges a laptop as happily as a phone.</p><h3>Highlights</h3><ul><li>100 W Power Delivery with an e-marker chip</li><li>Aluminium housings and a strain relief tested to 30,000 bends</li><li>A strap to keep it coiled in a bag</li></ul><h3>Good to know</h3><p>Buy 3 or more and each costs less.</p>",
+      "price": 12,
+      "sale_price": null,
+      "categories": [
+        "cables",
+        "power"
+      ],
+      "tags": [
+        "cables",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "100 W",
+        "colour": "Graphite",
+        "material": "Braided nylon",
+        "size": [
+          "1 m",
+          "2 m"
+        ],
+        "connector": "USB-C to USB-C, USB 2.0 data",
+        "lifetime": "Tested to 30,000 bends",
+        "warranty": "Lifetime"
+      },
+      "options": [
+        {
+          "name": "Length",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "1 m",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "2 m",
+              "price": 3,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 1200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 3,
+          "price": 10.5
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a neatly coiled graphite braided USB-C cable with aluminium connector housings, both ends visible",
+          "alt": "Braided USB-C cable",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "adhesive-cable-clips-10",
+      "name": "Adhesive Cable Clips, Pack of 10",
+      "description_html": "<p>Small silicone clips that hold charging cables at the edge of a desk or bedside table, so they stop sliding to the floor.</p><h3>Highlights</h3><ul><li>Holds cables up to 6 mm thick</li><li>Strong adhesive that peels off cleanly</li><li>Ten per pack</li></ul>",
+      "price": 6,
+      "sale_price": null,
+      "categories": [
+        "cables",
+        "power"
+      ],
+      "tags": [
+        "cables"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "colour": "White",
+        "material": "Silicone",
+        "size": "For cables up to 6 mm",
+        "warranty": "1 year"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 2000,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 10,
+          "price": 4.8
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "ten small round white silicone cable clips with adhesive backs, arranged in a neat grid",
+          "alt": "Ten white cable clips",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rechargeable-aa-battery-2500mah",
+      "name": "Rechargeable AA Battery, 2,500 mAh",
+      "description_html": "<p>High-capacity NiMH cells that arrive charged and hold 80% of their charge for a year in a drawer.</p><h3>Highlights</h3><ul><li>2,500 mAh for cameras, controllers and remotes</li><li>Recharge up to 1,000 times</li><li>Low self-discharge, ready to use</li></ul><h3>Good to know</h3><p>Sold singly in pairs, from 4. Prices drop at 12 and 24.</p>",
+      "price": 4.25,
+      "sale_price": null,
+      "categories": [
+        "batteries",
+        "power"
+      ],
+      "tags": [
+        "batteries"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "size": "AA",
+        "material": "NiMH",
+        "capacity": "2,500 mAh",
+        "lifetime": "Up to 1,000 charges",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 3200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 4,
+        "inc": 2
+      },
+      "tiers": [
+        {
+          "min": 12,
+          "price": 3.6
+        },
+        {
+          "min": 24,
+          "price": 3.2
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "smart-battery-charger-8-bay",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "four AA rechargeable batteries with plain matte white wrappers and silver tops, standing upright in a tight row, no markings",
+          "alt": "Four rechargeable AA batteries",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smart-battery-charger-8-bay",
+      "name": "Smart Battery Charger, 8 Bay",
+      "description_html": "<p>Charges each of its eight bays on its own and stops when each cell is full, so mixed batteries are no problem.</p><h3>Highlights</h3><ul><li>AA and AAA NiMH, any mix</li><li>A light per bay shows each cell's charge</li><li>Powered by USB-C</li></ul>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "batteries",
+        "power"
+      ],
+      "tags": [
+        "batteries"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "18 W",
+        "colour": "White",
+        "size": "AA and AAA",
+        "capacity": "Up to 8 cells at a time",
+        "connector": "USB-C input",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 160,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "rechargeable-aa-battery-2500mah",
+          "discount_percent": 10
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a white rectangular battery charger with eight slots, four of them holding plain white AA batteries, status lights unlit",
+          "alt": "8-bay battery charger",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "power-bank-10000mah",
+      "name": "10,000 mAh Power Bank",
+      "description_html": "<p>About two full phone charges in a slim aluminium case that fits a jacket pocket.</p><h3>Highlights</h3><ul><li>20 W USB-C fast charging, both ways</li><li>Charges two devices at once</li><li>Refills in about 3 hours</li></ul>",
+      "price": 39,
+      "sale_price": null,
+      "categories": [
+        "batteries",
+        "power"
+      ],
+      "tags": [
+        "batteries",
+        "new"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "20 W",
+        "colour": [
+          "Graphite",
+          "Sand",
+          "Cobalt"
+        ],
+        "material": "Aluminium",
+        "size": "Slim",
+        "capacity": "10,000 mAh",
+        "connector": "1 × USB-C in and out, 1 × USB-A out",
+        "weight": "190 g",
+        "warranty": "2 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Graphite",
+              "price": 0,
+              "color": "#3a3d42"
+            },
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8cdb8"
+            },
+            {
+              "name": "Cobalt",
+              "price": 0,
+              "color": "#1d4ed8"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 300,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a slim rounded rectangular power bank in matte graphite aluminium with two ports on one end",
+          "alt": "Slim power bank in graphite",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "three slim power banks in graphite, sand and cobalt blue fanned out on a white surface",
+          "alt": "The power bank in three colours",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "surge-protector-6-outlet-usb-c",
+      "name": "6-Outlet Surge Protector with USB-C",
+      "description_html": "<p>Six widely spaced outlets, so chargers and adapters don't block their neighbours, and a 30 W USB-C port at the end.</p><h3>Highlights</h3><ul><li>1,080 joule surge protection</li><li>Flat, angled plug fits behind furniture</li><li>Keyhole slots for wall mounting</li></ul>",
+      "price": 32,
+      "sale_price": null,
+      "categories": [
+        "power-strips",
+        "power"
+      ],
+      "tags": [
+        "power"
+      ],
+      "attributes": {
+        "brand": "Ohmstead",
+        "wattage": "1,875 W",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "1.8 m cord",
+        "connector": "6 AC outlets, 1 × USB-C (30 W), 1 × USB-A",
+        "warranty": "Lifetime"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 260,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a white six-outlet power strip with a flat plug and a braided white cord, outlets facing up, one USB-C and one USB-A port at the end",
+          "alt": "6-outlet surge protector",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smart-plug-mini",
+      "name": "Smart Plug Mini",
+      "description_html": "<p>Turns a lamp, a fan or a kettle into something you can schedule, without blocking the outlet below it.</p><h3>Highlights</h3><ul><li>Schedules, timers and an away mode that varies the times</li><li>Energy monitoring in the app</li><li>Works with any Matter controller</li></ul><h3>Good to know</h3><p>Two or more cost less each; four is the usual starter set.</p>",
+      "price": 14,
+      "sale_price": null,
+      "categories": [
+        "plugs-switches",
+        "smart-home"
+      ],
+      "tags": [
+        "smart",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "wattage": "1,800 W",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "Mini, leaves the second outlet free",
+        "connectivity": "Wi-Fi 2.4 GHz, Matter",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 680,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 2,
+          "price": 12.5
+        },
+        {
+          "min": 4,
+          "price": 11
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "motion-sensor",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a compact rounded white smart plug with a small side button and a single outlet face, three-quarter view",
+          "alt": "Smart plug mini",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "a white smart plug in a wall outlet behind a table lamp glowing warm on a light oak sideboard",
+          "alt": "The smart plug behind a lamp",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smart-dimmer-switch",
+      "name": "Smart Dimmer Switch",
+      "description_html": "<p>Replaces a standard switch and dims any dimmable bulb, smart or not, from the wall, the app or a schedule.</p><h3>Highlights</h3><ul><li>Works with ordinary dimmable LEDs, no smart bulbs required</li><li>A thin light bar shows the level</li><li>Neutral wire required</li></ul><h3>In the box</h3><ul><li>Dimmer switch</li><li>Wall plate</li><li>Wire connectors and screws</li></ul>",
+      "price": 39,
+      "sale_price": null,
+      "categories": [
+        "plugs-switches",
+        "smart-home"
+      ],
+      "tags": [
+        "smart"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "wattage": "Up to 150 W LED",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "Single gang",
+        "connectivity": "Wi-Fi 2.4 GHz, Matter",
+        "dimmable": "Yes, LED, halogen and incandescent",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 190,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a slim white smart wall dimmer switch with a single wide rocker and a thin vertical light bar on a white wall plate, front view",
+          "alt": "Smart dimmer switch",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "motion-sensor",
+      "name": "Motion Sensor",
+      "description_html": "<p>Switches lights on as you walk in and off when the room is empty, and it can tell daylight from dusk.</p><h3>Highlights</h3><ul><li>120-degree field of view, 7 m range</li><li>Built-in light sensor</li><li>Magnetic mount, sticks or screws to a wall</li></ul>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "sensors",
+        "smart-home"
+      ],
+      "tags": [
+        "smart"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "45 mm across",
+        "connectivity": "Thread, Matter",
+        "battery_life": "Up to 2 years, CR2450",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 240,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a small round white motion sensor with a frosted dome lens on a small magnetic mount",
+          "alt": "Motion sensor",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "water-leak-sensor",
+      "name": "Water Leak Sensor",
+      "description_html": "<p>Sits under a sink, a water heater or a washing machine and alerts your phone the moment it gets wet.</p><h3>Highlights</h3><ul><li>Loud built-in alarm as well as phone alerts</li><li>Contacts on the underside sense a film of water</li><li>Waterproof to IP67</li></ul>",
+      "price": 22,
+      "sale_price": 18,
+      "categories": [
+        "sensors",
+        "smart-home"
+      ],
+      "tags": [
+        "smart",
+        "sale"
+      ],
+      "attributes": {
+        "brand": "Fenmoor",
+        "colour": "White",
+        "material": "Polycarbonate",
+        "size": "50 mm across",
+        "connectivity": "Thread, Matter",
+        "battery_life": "Up to 3 years, CR2032",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 210,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a flat round white water leak sensor tilted to show three small metal contact points on its underside",
+          "alt": "Water leak sensor",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gooseneck-kettle-variable-temperature",
+      "name": "Variable-Temperature Gooseneck Kettle",
+      "description_html": "<p>A slow, steady pour for pour-over coffee and green tea, at the exact temperature each needs.</p><h3>Highlights</h3><ul><li>Set 40 to 100 °C in 1 degree steps</li><li>Holds temperature for 60 minutes</li><li>Counterweighted handle for a controlled pour</li></ul><h3>Good to know</h3><p>Descale monthly in hard water areas to keep the temperature accurate.</p>",
+      "price": 99,
+      "sale_price": null,
+      "categories": [
+        "kettles",
+        "small-appliances",
+        "kitchen"
+      ],
+      "tags": [
+        "kitchen",
+        "best-seller"
+      ],
+      "attributes": {
+        "brand": "Quillfield",
+        "wattage": "1,200 W",
+        "colour": [
+          "Matte Black",
+          "Stone",
+          "Brushed Steel"
+        ],
+        "material": "Stainless steel",
+        "size": "0.9 L",
+        "capacity": "0.9 L",
+        "dimensions": "29 × 16 × 21 cm",
+        "warranty": "2 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Matte Black",
+              "price": 0,
+              "color": "#1f2226"
+            },
+            {
+              "name": "Stone",
+              "price": 0,
+              "color": "#cfc8bc"
+            },
+            {
+              "name": "Brushed Steel",
+              "price": 10,
+              "color": "#a7a9ac"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 90,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "kettle-machine-descaler-4",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a matte black electric gooseneck pour-over kettle with a slim curved spout and a round base with a small dial, side view",
+          "alt": "Gooseneck kettle in matte black",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "a matte black gooseneck kettle pouring a thin stream of water into a ceramic pour-over coffee dripper on a light oak counter, morning light",
+          "alt": "The kettle pouring over coffee",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "electric-kettle-1-7l",
+      "name": "1.7 L Electric Kettle",
+      "description_html": "<p>Boils a full litre in about four minutes, with no plastic touching the water.</p><h3>Highlights</h3><ul><li>All-steel interior and lid</li><li>Removable limescale filter</li><li>Boil-dry protection and auto shut-off</li></ul>",
+      "price": 45,
+      "sale_price": null,
+      "categories": [
+        "kettles",
+        "small-appliances",
+        "kitchen"
+      ],
+      "tags": [
+        "kitchen"
+      ],
+      "attributes": {
+        "brand": "Quillfield",
+        "wattage": "1,500 W",
+        "colour": "Brushed Steel",
+        "material": "Stainless steel",
+        "size": "1.7 L",
+        "capacity": "1.7 L",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 150,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "gooseneck-kettle-variable-temperature"
+      ],
+      "cross_sells": [
+        {
+          "product": "kettle-machine-descaler-4",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a brushed stainless steel electric jug kettle with a black handle on a round power base, three-quarter view",
+          "alt": "1.7 L electric kettle",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "conical-burr-grinder",
+      "name": "Conical Burr Coffee Grinder",
+      "description_html": "<p>Steel conical burrs grind evenly from espresso-fine to French-press coarse, slowly enough to keep the beans cool.</p><h3>Highlights</h3><ul><li>40 click settings</li><li>Timed dosing in 0.1 second steps</li><li>Burrs lift out for cleaning, no tools</li></ul>",
+      "price": 139,
+      "sale_price": null,
+      "categories": [
+        "coffee",
+        "small-appliances",
+        "kitchen"
+      ],
+      "tags": [
+        "kitchen"
+      ],
+      "attributes": {
+        "brand": "Quillfield",
+        "wattage": "150 W",
+        "colour": "Matte Black",
+        "material": [
+          "Steel",
+          "Aluminium"
+        ],
+        "size": "40 grind settings",
+        "capacity": "Bean hopper 250 g",
+        "dimensions": "32 × 14 × 18 cm",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 70,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gooseneck-kettle-variable-temperature",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a matte black conical burr coffee grinder with a clear bean hopper on top filled with dark roasted beans and a small grounds cup at the front",
+          "alt": "Conical burr coffee grinder",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pitcher-filter-cartridge",
+      "name": "Water Pitcher Filter Cartridge",
+      "description_html": "<p>Reduces chlorine taste, limescale and sediment for about two months of everyday use.</p><h3>Highlights</h3><ul><li>Fits Quillfield and most standard pitchers</li><li>Coconut-shell carbon</li><li>Recyclable housing</li></ul><h3>Good to know</h3><p>Subscribe and a new cartridge arrives every 2 months for less than buying it each time.</p>",
+      "price": 9,
+      "sale_price": null,
+      "categories": [
+        "filters-refills",
+        "kitchen"
+      ],
+      "tags": [
+        "kitchen",
+        "refills"
+      ],
+      "attributes": {
+        "brand": "Quillfield",
+        "colour": "White",
+        "material": "Activated carbon",
+        "size": "Standard",
+        "capacity": "150 L, about 2 months",
+        "lifetime": "150 L"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 1500,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every 2 months",
+          "interval": "monthly",
+          "interval_count": 2,
+          "price": 7.65,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 3,
+          "price": 8
+        },
+        {
+          "min": 6,
+          "price": 7.25
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a white cylindrical water filter cartridge with a ribbed top grip, standing upright, no markings",
+          "alt": "Water filter cartridge",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "kettle-machine-descaler-4",
+      "name": "Kettle & Machine Descaler, 4 Sachets",
+      "description_html": "<p>Citric-acid descaler for kettles and coffee machines. One sachet clears a season of limescale in 20 minutes.</p><h3>Highlights</h3><ul><li>Odourless and food-safe</li><li>Safe for stainless steel, glass and aluminium</li><li>Four single-use sachets</li></ul>",
+      "price": 12,
+      "sale_price": null,
+      "categories": [
+        "filters-refills",
+        "kitchen"
+      ],
+      "tags": [
+        "kitchen",
+        "refills"
+      ],
+      "attributes": {
+        "brand": "Quillfield",
+        "material": "Citric acid, food-safe",
+        "capacity": "4 uses"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 600,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every 3 months",
+          "interval": "monthly",
+          "interval_count": 3,
+          "price": 10.8,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "four small plain white paper sachets fanned out beside a small white ceramic dish of fine white powder",
+          "alt": "Four descaler sachets",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "powered-bookshelf-speakers",
+      "name": "Powered Bookshelf Speakers, Pair",
+      "description_html": "<p>A pair of powered speakers for a turntable, a TV or a laptop, with the amplifier built in and room-filling bass from a small cabinet.</p><h3>Highlights</h3><ul><li>Four inputs, including a phono stage for turntables</li><li>Bass and treble on the back panel</li><li>Remote included</li></ul><h3>In the box</h3><ul><li>Two speakers</li><li>Speaker link cable</li><li>Remote</li><li>Power cable</li></ul>",
+      "price": 279,
+      "sale_price": null,
+      "categories": [
+        "speakers",
+        "audio"
+      ],
+      "tags": [
+        "audio"
+      ],
+      "attributes": {
+        "brand": "Mirrowby",
+        "wattage": "2 × 40 W",
+        "colour": [
+          "Walnut",
+          "Black Ash"
+        ],
+        "material": [
+          "Wood veneer",
+          "Fabric"
+        ],
+        "size": "Bookshelf",
+        "connectivity": "Bluetooth 5.3, optical, RCA, USB-C audio",
+        "dimensions": "Each 25 × 15 × 20 cm",
+        "weight": "7.4 kg the pair",
+        "warranty": "3 years"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Walnut",
+              "price": 0,
+              "color": "#6b4a32"
+            },
+            {
+              "name": "Black Ash",
+              "price": 0,
+              "color": "#2a2a2a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "surge-protector-6-outlet-usb-c",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a pair of compact powered bookshelf speakers with walnut wood veneer cabinets and grey fabric grilles, one slightly angled",
+          "alt": "Walnut bookshelf speakers",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "walnut bookshelf speakers on a light oak media console either side of a turntable, a white wall behind, soft daylight",
+          "alt": "The speakers either side of a turntable",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pocket-bluetooth-speaker",
+      "name": "Pocket Bluetooth Speaker",
+      "description_html": "<p>Small enough for a pocket, waterproof enough for the shower, and loud enough for a kitchen.</p><h3>Highlights</h3><ul><li>12 hours of play</li><li>Pair two for stereo</li><li>Floats, and survives a drop from 1.5 m</li></ul>",
+      "price": 59,
+      "sale_price": null,
+      "categories": [
+        "speakers",
+        "audio"
+      ],
+      "tags": [
+        "audio"
+      ],
+      "attributes": {
+        "brand": "Mirrowby",
+        "wattage": "5 W",
+        "colour": [
+          "Graphite",
+          "Sand",
+          "Cobalt"
+        ],
+        "material": [
+          "Fabric",
+          "Silicone"
+        ],
+        "size": "Pocket",
+        "battery_life": "12 hours",
+        "connectivity": "Bluetooth 5.3, waterproof to IP67",
+        "weight": "210 g",
+        "warranty": "2 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Graphite",
+              "price": 0,
+              "color": "#3a3d42"
+            },
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8cdb8"
+            },
+            {
+              "name": "Cobalt",
+              "price": 0,
+              "color": "#1d4ed8"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 340,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "powered-bookshelf-speakers"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a small rounded cylindrical portable speaker wrapped in graphite woven fabric with a silicone strap loop, upright",
+          "alt": "Pocket Bluetooth speaker",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "compact-soundbar",
+      "name": "Compact Soundbar",
+      "description_html": "<p>Clearer dialogue and fuller sound for TVs up to 55 inches, in a bar short enough for a bedroom.</p><h3>Highlights</h3><ul><li>Dialogue mode lifts voices over music and effects</li><li>One HDMI cable, controlled by your TV remote</li><li>Night mode keeps the peaks down</li></ul><h3>Good to know</h3><p>Ships from 1 December. Pre-order now and it is reserved for you; you pay when it ships.</p>",
+      "price": 199,
+      "sale_price": null,
+      "categories": [
+        "speakers",
+        "audio"
+      ],
+      "tags": [
+        "audio",
+        "new"
+      ],
+      "attributes": {
+        "brand": "Mirrowby",
+        "wattage": "60 W",
+        "colour": "Black",
+        "material": "Fabric",
+        "size": "60 cm wide",
+        "connectivity": "HDMI eARC, optical, Bluetooth 5.3",
+        "dimensions": "60 × 7 × 9 cm",
+        "warranty": "2 years"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "a slim low-profile black soundbar with a wrap-around dark grey fabric grille, front three-quarter view",
+          "alt": "Compact soundbar",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "over-ear-wireless-headphones",
+      "name": "Over-Ear Wireless Headphones",
+      "description_html": "<p>Light, cushioned headphones with noise cancelling that takes the edge off trains and open offices, and a battery that lasts a week of commutes.</p><h3>Highlights</h3><ul><li>Adaptive noise cancelling and a transparency mode</li><li>40 hours per charge; 10 minutes gives 5 hours</li><li>Folds flat into the case</li></ul><h3>In the box</h3><ul><li>Headphones</li><li>Carry case</li><li>USB-C cable</li></ul>",
+      "price": 169,
+      "sale_price": 139,
+      "categories": [
+        "headphones",
+        "audio"
+      ],
+      "tags": [
+        "audio",
+        "sale"
+      ],
+      "attributes": {
+        "brand": "Mirrowby",
+        "colour": [
+          "Graphite",
+          "Sand"
+        ],
+        "material": [
+          "Aluminium",
+          "Vegan leather"
+        ],
+        "size": "Over-ear",
+        "battery_life": "40 hours with noise cancelling",
+        "connectivity": "Bluetooth 5.3, USB-C audio",
+        "weight": "250 g",
+        "warranty": "2 years"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Graphite",
+              "price": 0,
+              "color": "#3a3d42"
+            },
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8cdb8"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 110,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "usb-c-charger-20w",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "a pair of over-ear wireless headphones in graphite with soft cushioned ear cups and a slim padded headband, three-quarter view",
+          "alt": "Over-ear headphones in graphite",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "sand-coloured over-ear headphones resting on two stacked hardcover books with plain covers on a light oak desk",
+          "alt": "The headphones on a desk",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About Ohmstead",
+      "template": null,
+      "content_html": "<p>Ohmstead started in 2014 as a lighting counter in a former brass foundry on Foundry Row in Columbus, Ohio. The idea was simple: stock the parts a home actually runs on, explain them properly, and keep them on the shelf.</p><h2>What we stock</h2><p>Lighting, power and charging, smart home, kitchen and audio: our own Ohmstead basics alongside makers we have tested for years, including Wickmoor lamps, Fenmoor smart home, Quillfield kitchen and Mirrowby audio.</p><h2>How we choose</h2><ul><li>Every product is used in our own homes for a month before we list it.</li><li>Specs are measured, not copied from the box.</li><li>If a cheaper part does the job, we say so.</li></ul><h2>Where we are</h2><p>Our warehouse and pickup counter are at 1180 Foundry Row, Columbus. Orders placed by 2 pm ET leave the same day.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact us",
+      "template": null,
+      "content_html": "<p>Questions about a product, an order or which part fits? We answer within one business day, usually much sooner.</p><h2>Reach us</h2><ul><li>Email: help@ohmstead.example</li><li>Phone: +1 614-555-0142, Monday to Friday, 9 am to 6 pm ET</li><li>Pickup counter: 1180 Foundry Row, Columbus, OH 43215, weekdays 10 am to 5 pm</li></ul><h2>Before you write</h2><ul><li>For an order, include your order number.</li><li>For a product, the spec table on its page lists sizes, bases, ports and ratings.</li></ul>"
+    },
+    {
+      "slug": "shipping-returns",
+      "title": "Shipping and returns",
+      "template": null,
+      "content_html": "<h2>Shipping</h2><ul><li>Orders placed by 2 pm ET on a business day leave the same day.</li><li>US standard, 3 to 5 business days: $5.95, free over $49.</li><li>US express, 1 to 2 business days: $14.95.</li><li>Canada standard, 5 to 8 business days: $12.95, free over $99. Duties and taxes are collected at checkout.</li><li>Floor lamps and other large items ship by ground in their own box.</li></ul><h2>Returns</h2><ul><li>Return anything unused in its original packaging within 60 days for a full refund.</li><li>Opened bulbs, batteries, filters and descaler can only come back if they are faulty.</li><li>Faulty within warranty? We send the replacement first, with a prepaid label for the old one.</li><li>To start a return, email help@ohmstead.example with your order number.</li></ul>"
+    },
+    {
+      "slug": "faq",
+      "title": "Frequently asked questions",
+      "template": null,
+      "content_html": "<h2>Which bulb fits my lamp?</h2><p>Most North American lamps and ceiling fittings take an E26 medium base. The base and size of every bulb are in its spec table, and our guide <strong>How to choose an LED bulb</strong> covers the rest.</p><h2>How do volume prices work?</h2><p>Bulbs, batteries, cables, smart plugs and filters cost less each as you buy more. The table on each product page shows the steps, and the cart applies the lower price automatically.</p><h2>Why can I only buy batteries in pairs?</h2><p>Rechargeable cells last longest when they are charged and used together, so we sell them in matched pairs, from 4.</p><h2>Can I pause a filter subscription?</h2><p>Yes. Skip, pause or cancel from your account at any time, with no fee.</p><h2>Do you ship to Canada?</h2><p>Yes, with duties and taxes collected at checkout, so nothing is due on delivery.</p>"
+    },
+    {
+      "slug": "compare",
+      "title": "Compare products",
+      "template": "compare",
+      "content_html": "<p>Tick Compare on up to four products in any list, then choose Compare selected to see their specs side by side.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "guides",
+    "title": "Buying guides",
+    "posts": [
+      {
+        "slug": "how-to-choose-an-led-bulb",
+        "title": "How to choose an LED bulb",
+        "date": "2026-09-18",
+        "tags": [
+          "lighting"
+        ],
+        "content_html": "<p>Choosing a bulb used to mean choosing watts. With LEDs, watts only tell you what it costs to run. Three numbers matter instead: lumens, colour temperature and the base.</p><h2>Lumens: how bright</h2><ul><li>450 lm replaces a 40 W incandescent</li><li>800 lm replaces a 60 W</li><li>1,100 lm replaces a 75 W</li><li>1,600 lm replaces a 100 W</li></ul><h2>Colour temperature: how warm</h2><ul><li>2200 to 2700 K: warm, for living rooms and bedrooms</li><li>3000 K: soft white, for kitchens and bathrooms</li><li>4000 K: neutral, for desks and workshops</li><li>5000 K: daylight, for garages and close work</li></ul><h2>The base: will it fit</h2><p>Most North American fittings take E26, the standard medium screw base. Chandeliers often take the smaller E12, and track lights the twist-lock GU10. Every bulb's base is in its spec table.</p><h2>Dimming without buzz</h2><p>Choose a bulb marked dimmable and pair it with an LED-rated dimmer. Flicker or a hum almost always means an old dimmer made for incandescents.</p>",
+        "image": {
+          "prompt": "five LED bulbs of different shapes in a row on a white surface (a standard bulb, a globe, a flood, a candle and a clear filament bulb), each glowing at a slightly different warmth from amber to cool white",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "fast-charging-explained",
+        "title": "Fast charging, explained",
+        "date": "2026-10-22",
+        "tags": [
+          "power"
+        ],
+        "content_html": "<p>Fast charging comes down to watts, and to every part of the chain agreeing on them: the charger, the cable and the device.</p><h2>How many watts you need</h2><ul><li>Phones: 20 to 30 W</li><li>Tablets: 30 to 45 W</li><li>Laptops: 45 to 100 W</li></ul><h2>USB-C Power Delivery</h2><p>A USB-C charger and device agree on the fastest safe speed before power flows, so a 65 W charger is perfectly safe for a phone: the phone takes only what it can use.</p><h2>Do not forget the cable</h2><p>A basic USB-C cable carries up to 60 W. Laptops that charge faster need a cable rated for 100 W, which has a small chip in its connector that tells the charger it is safe.</p><h2>Why GaN chargers are smaller</h2><p>Gallium nitride parts waste less energy as heat, so a 65 W GaN charger can be half the size of an older laptop brick, and still charge three devices at once.</p>",
+        "image": {
+          "prompt": "a matte graphite GaN wall charger and a coiled graphite braided cable on a light oak desk beside a closed laptop and a phone lying face down, soft daylight",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Lighting",
+        "type": "category",
+        "value": "lighting",
+        "items": [
+          {
+            "name": "Bulbs",
+            "type": "category",
+            "value": "bulbs",
+            "items": [
+              {
+                "name": "LED bulbs",
+                "type": "category",
+                "value": "led-bulbs",
+                "items": []
+              },
+              {
+                "name": "Smart bulbs",
+                "type": "category",
+                "value": "smart-bulbs",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Lamps",
+            "type": "category",
+            "value": "lamps",
+            "items": [
+              {
+                "name": "Desk lamps",
+                "type": "category",
+                "value": "desk-lamps",
+                "items": []
+              },
+              {
+                "name": "Floor lamps",
+                "type": "category",
+                "value": "floor-lamps",
+                "items": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Power & charging",
+        "type": "category",
+        "value": "power",
+        "items": [
+          {
+            "name": "Chargers",
+            "type": "category",
+            "value": "chargers",
+            "items": [
+              {
+                "name": "Wall chargers",
+                "type": "category",
+                "value": "wall-chargers",
+                "items": []
+              },
+              {
+                "name": "Wireless chargers",
+                "type": "category",
+                "value": "wireless-chargers",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Cables",
+            "type": "category",
+            "value": "cables",
+            "items": []
+          },
+          {
+            "name": "Batteries",
+            "type": "category",
+            "value": "batteries",
+            "items": []
+          },
+          {
+            "name": "Power strips",
+            "type": "category",
+            "value": "power-strips",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Smart home",
+        "type": "category",
+        "value": "smart-home",
+        "items": [
+          {
+            "name": "Plugs & switches",
+            "type": "category",
+            "value": "plugs-switches",
+            "items": []
+          },
+          {
+            "name": "Sensors",
+            "type": "category",
+            "value": "sensors",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Kitchen",
+        "type": "category",
+        "value": "kitchen",
+        "items": [
+          {
+            "name": "Small appliances",
+            "type": "category",
+            "value": "small-appliances",
+            "items": [
+              {
+                "name": "Kettles",
+                "type": "category",
+                "value": "kettles",
+                "items": []
+              },
+              {
+                "name": "Coffee",
+                "type": "category",
+                "value": "coffee",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Filters & refills",
+            "type": "category",
+            "value": "filters-refills",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Audio",
+        "type": "category",
+        "value": "audio",
+        "items": [
+          {
+            "name": "Speakers",
+            "type": "category",
+            "value": "speakers",
+            "items": []
+          },
+          {
+            "name": "Headphones",
+            "type": "category",
+            "value": "headphones",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Guides",
+        "type": "url",
+        "value": "/blogs/guides",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "All products",
+            "type": "url",
+            "value": "/products",
+            "items": []
+          },
+          {
+            "name": "Categories",
+            "type": "url",
+            "value": "/categories",
+            "items": []
+          },
+          {
+            "name": "Buying guides",
+            "type": "url",
+            "value": "/blogs/guides",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "faq",
+        "items": [
+          {
+            "name": "Shipping and returns",
+            "type": "page",
+            "value": "shipping-returns",
+            "items": []
+          },
+          {
+            "name": "FAQ",
+            "type": "page",
+            "value": "faq",
+            "items": []
+          },
+          {
+            "name": "Contact us",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          },
+          {
+            "name": "Refund policy",
+            "type": "url",
+            "value": "/policies/refund",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Company",
+        "type": "page",
+        "value": "about",
+        "items": [
+          {
+            "name": "About Ohmstead",
+            "type": "page",
+            "value": "about",
+            "items": []
+          },
+          {
+            "name": "Privacy",
+            "type": "url",
+            "value": "/policies/privacy",
+            "items": []
+          },
+          {
+            "name": "Terms",
+            "type": "url",
+            "value": "/policies/terms",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1536x1024",
+      "use": "home \"banners\" (promo_banners) banner 1, and the mega menu promo tile for Lighting",
+      "prompt": "a bright modern living room at golden hour: an oak-and-linen floor lamp and a matte black arched lamp glowing warm, light oak furniture, a pale grey sofa with one cobalt blue cushion, white walls",
+      "alt": ""
+    },
+    {
+      "key": "banner_power",
+      "size": "1536x1024",
+      "use": "home \"banners\" banner 2, and the mega menu promo tile for Power & charging",
+      "prompt": "a neat flat lay on a white surface: a graphite GaN wall charger, a coiled graphite braided USB-C cable, a round fabric wireless charging pad and a slim cobalt blue power bank, evenly spaced",
+      "alt": ""
+    },
+    {
+      "key": "banner_smart",
+      "size": "1536x1024",
+      "use": "home \"banners\" banner 3, and the mega menu promo tile for Smart home",
+      "prompt": "a white smart plug, a small round motion sensor and a slim white dimmer switch arranged on a pale grey surface with soft shadows, calm and minimal",
+      "alt": ""
+    },
+    {
+      "key": "about",
+      "size": "1536x1024",
+      "use": "the About page (pages \"about\"): the image at the top of its content, alt \"The Ohmstead warehouse counter\"",
+      "alt": "The Ohmstead warehouse counter",
+      "prompt": "the interior of a bright, orderly supply room with tall pale wood shelving holding neatly stacked plain white boxes, a long light oak counter in front and warm pendant lights above, no people, no signage"
+    }
+  ],
+  "theme_settings_notes": "By section id, after import (theme-catalog templates and groups):\n- header group, \"promo\" (promo_bar): messages 1 \"Free US shipping on orders over $49\" linking /pages/shipping-returns; 2 \"Buy more, pay less: volume prices on bulbs, batteries and filters\" linking /categories/led-bulbs; 3 \"Order by 2 pm ET and it ships the same day\". No end date.\n- header group, \"header\" (mega_menu): menu main_menu. promos: item \"Lighting\": image home_images.hero, heading \"Warm light, low watts\", text \"LED bulbs from $3.40 each by the 24\", link \"Shop LED bulbs\" /categories/led-bulbs; item \"Power & charging\": image home_images.banner_power, heading \"One charger for everything\", link \"Shop the 65 W GaN\" /products/gan-charger-65w-3-port; item \"Smart home\": image home_images.banner_smart, heading \"Matter-ready, no hub\", link \"Shop smart home\" /categories/smart-home.\n- home \"banners\" (promo_banners): 1 image hero, eyebrow \"Lighting\", heading \"Light every room, warmly\", text \"Bulbs, lamps and smart lighting, with volume prices on every bulb.\", link \"Shop lighting\" /categories/lighting, tone accent; 2 image banner_power, eyebrow \"Power & charging\", heading \"Charge everything\", link \"Shop chargers\" /categories/chargers, tone muted; 3 image banner_smart, eyebrow \"Smart home\", heading \"Start with one plug\", link \"Shop smart home\" /categories/smart-home, tone dark.\n- home \"categories\" (category_tiles): as the template (top categories: the 5 departments).\n- home \"best-sellers\" (dense_grid): products {\"from\": \"products\", \"products\": [\"a19-led-bulb-60w-equivalent\", \"gan-charger-65w-3-port\", \"smart-plug-mini\", \"usb-c-to-usb-c-cable-braided\", \"arc-led-desk-lamp\", \"gooseneck-kettle-variable-temperature\", \"rechargeable-aa-battery-2500mah\", \"smart-colour-bulb-a19\", \"over-ear-wireless-headphones\", \"column-floor-lamp-linen\", \"pitcher-filter-cartridge\", \"reach-arc-floor-lamp\"]} (a new store has no sales to sort by).\n- home \"new-arrivals\" (dense_grid): products {\"from\": \"products\", \"products\": [\"compact-soundbar\", \"pivot-task-lamp-wireless-charging\", \"wireless-charging-stand-3-in-1\", \"power-bank-10000mah\", \"smart-lighting-starter-kit\", \"water-leak-sensor\"]}.\n- product, collection, search and cart templates: nothing to set (up-sells, cross-sells, tiers and specs come from the data).\nFormat notes for the importer:\n- Each product lists its leaf category and every parent (leaf first), so a department page lists everything under it.\n- Category images: the 5 departments have prompts (square: category tiles are 1:1, contained on white); the 20 sub-categories use {\"from_product\": slug}, meaning that product's first image (no generation).\n- Attribute values may be arrays (multi-value; Swell's filters count each value). colour mirrors each product's Colour, Shade or Finish option values; link the option to the colour attribute (attribute_id) if the importer supports it.\n- quantity {min 4, inc 2} on the AA battery shows \"Minimum order 4 · Sold in multiples of 2\" on cards. tiers are guest quantity prices.\n- home_images \"about\" is the About page's photo, at the top of its content.",
+  "section_content": [
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "promo": {
+          "messages": [
+            {
+              "text": "Free US shipping on orders over $49",
+              "link_label": "Shipping and returns",
+              "link_href": "/pages/shipping-returns"
+            },
+            {
+              "text": "Buy more, pay less: volume prices on bulbs, batteries and filters",
+              "link_label": "Shop LED bulbs",
+              "link_href": "/categories/led-bulbs"
+            },
+            {
+              "text": "Order by 2 pm ET and it ships the same day"
+            }
+          ]
+        },
+        "header": {
+          "promos": [
+            {
+              "item": "Lighting",
+              "image": {
+                "$image": "hero"
+              },
+              "heading": "Warm light, low watts",
+              "text": "LED bulbs from $3.40 each when you buy 24.",
+              "link_label": "Shop LED bulbs",
+              "link_href": "/categories/led-bulbs"
+            },
+            {
+              "item": "Power & charging",
+              "image": {
+                "$image": "banner_power"
+              },
+              "heading": "One charger for everything",
+              "text": "65 W from one port, shared across a laptop, a phone and earbuds.",
+              "link_label": "Shop the 65 W GaN charger",
+              "link_href": "/products/gan-charger-65w-3-port"
+            },
+            {
+              "item": "Smart home",
+              "image": {
+                "$image": "banner_smart"
+              },
+              "heading": "Matter-ready",
+              "text": "Plugs, a dimmer and sensors that join the system you already have.",
+              "link_label": "Shop smart home",
+              "link_href": "/categories/smart-home"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "footer": {
+          "tagline": "Bulbs, chargers, smart home and kitchen supplies, shipped from Columbus, Ohio."
+        }
+      }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "banners": {
+          "banners": [
+            {
+              "image": {
+                "$image": "hero"
+              },
+              "eyebrow": "Lighting",
+              "heading": "Light every room, warmly",
+              "text": "Bulbs, lamps and smart lighting, with volume prices on every bulb.",
+              "link_label": "Shop lighting",
+              "link_href": "/categories/lighting",
+              "tone": "accent",
+              "icon": "sparkle"
+            },
+            {
+              "image": {
+                "$image": "banner_power"
+              },
+              "eyebrow": "Power & charging",
+              "heading": "Charge everything",
+              "link_label": "Shop chargers",
+              "link_href": "/categories/chargers",
+              "tone": "muted",
+              "icon": "box"
+            },
+            {
+              "image": {
+                "$image": "banner_smart"
+              },
+              "eyebrow": "Smart home",
+              "heading": "Start with one plug",
+              "link_label": "Shop smart home",
+              "link_href": "/categories/smart-home",
+              "tone": "dark",
+              "icon": "compass"
+            }
+          ]
+        },
+        "best-sellers": {
+          "products": {
+            "from": "products",
+            "products": [
+              "a19-led-bulb-60w-equivalent",
+              "gan-charger-65w-3-port",
+              "smart-plug-mini",
+              "usb-c-to-usb-c-cable-braided",
+              "arc-led-desk-lamp",
+              "gooseneck-kettle-variable-temperature",
+              "rechargeable-aa-battery-2500mah",
+              "smart-colour-bulb-a19",
+              "over-ear-wireless-headphones",
+              "column-floor-lamp-linen",
+              "pitcher-filter-cartridge",
+              "reach-arc-floor-lamp"
+            ]
+          }
+        },
+        "new-arrivals": {
+          "products": {
+            "from": "products",
+            "products": [
+              "compact-soundbar",
+              "pivot-task-lamp-wireless-charging",
+              "wireless-charging-stand-3-in-1",
+              "power-bank-10000mah",
+              "smart-lighting-starter-kit",
+              "water-leak-sensor"
+            ]
+          }
+        },
+        "newsletter": {
+          "heading": "New products and restocks",
+          "text": "One email a month: what's new, what's back in stock and what's on sale.",
+          "note": "Unsubscribe any time."
+        }
+      }
+    }
+  ]
+}

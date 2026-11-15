@@ -1,0 +1,138 @@
+{
+  "$format": 1,
+  "catalog": {
+    "$label": "Product lists: quick add and compare",
+    "$notes": {
+      "add": "Quick add button on a product card",
+      "choose": "Link on a product card when the product has choices to make",
+      "in_stock": "Stock line on a product card",
+      "out_of_stock": "Stock line on a product card that can't be bought",
+      "discontinued": "Stock line on a discontinued product's card",
+      "tier_from": "Lowest volume price on a product card; {price} and {min} are filled in",
+      "compare": "Compare tick box on a product card",
+      "compare_named": "Compare tick box's full name (screen readers); {name} is the product",
+      "compare_go": "Button that opens the compare page",
+      "compare_hint": "Note beside the compare button",
+      "sale_percent": "Sale badge with the discount; {percent} is filled in",
+      "min_order": "Line on a product card when the product has a minimum quantity; {min} is filled in",
+      "multiples": "Line on a product card when the product is sold in multiples; {step} is filled in",
+      "view": "Label of the grid or list switch on product lists (screen readers)",
+      "view_grid": "Grid view button (screen readers)",
+      "view_list": "List view button (screen readers)"
+    },
+    "add": "Add",
+    "choose": "Choose options",
+    "in_stock": "In stock",
+    "out_of_stock": "Out of stock",
+    "discontinued": "Discontinued",
+    "sale_percent": "−{percent}%",
+    "tier_from": "From {price} at {min}+",
+    "min_order": "Minimum order {min}",
+    "multiples": "Sold in multiples of {step}",
+    "compare": "Compare",
+    "compare_named": "Compare {name}",
+    "compare_go": "Compare selected",
+    "compare_hint": "Tick up to 4 products, then compare them.",
+    "view": "View",
+    "view_grid": "Grid",
+    "view_list": "List"
+  },
+  "compare": {
+    "$label": "Compare page",
+    "$notes": {
+      "empty": "Compare page with no products chosen",
+      "browse": "Link to all products on an empty compare page",
+      "product": "First row's heading on the compare table",
+      "price": "Price row's heading",
+      "availability": "Stock row's heading",
+      "differs": "Word on a row whose values differ (screen readers)",
+      "not_listed": "A product without that detail (screen readers)"
+    },
+    "empty": "Tick Compare on up to 4 products to see them side by side here.",
+    "browse": "Browse all products",
+    "product": "Product",
+    "price": "Price",
+    "availability": "Availability",
+    "differs": "Differs",
+    "not_listed": "Not listed"
+  },
+  "tiers": {
+    "$label": "Volume pricing",
+    "$notes": {
+      "title": "Volume pricing heading on a product page",
+      "quantity": "Quantity column heading",
+      "each": "Price column heading",
+      "saving": "Saving column heading",
+      "range": "A quantity range; {min} and {max} are filled in",
+      "plus": "A quantity and up; {min} is filled in",
+      "note": "Line under the volume prices"
+    },
+    "title": "Volume pricing",
+    "quantity": "Quantity",
+    "each": "Price each",
+    "saving": "Saving",
+    "range": "{min}–{max}",
+    "plus": "{min}+",
+    "note": "The cart applies these prices automatically."
+  },
+  "specs": {
+    "$label": "Specifications",
+    "$notes": {
+      "title": "Specifications heading on a product page",
+      "name": "First column heading (screen readers)",
+      "value": "Second column heading (screen readers)"
+    },
+    "title": "Specifications",
+    "name": "Feature",
+    "value": "Details"
+  },
+  "promo": {
+    "$label": "Promotion bar",
+    "$notes": {
+      "label": "Promotion bar's name (screen readers)",
+      "ends": "End date after a promotion; {date} is filled in"
+    },
+    "label": "Promotions",
+    "ends": "Ends {date}"
+  },
+  "mega": {
+    "$label": "Header menu",
+    "$notes": {
+      "shop_all": "First link in a menu panel; {name} is the menu item"
+    },
+    "shop_all": "Shop all {name}"
+  },
+  "service": {
+    "$label": "Service strip",
+    "$notes": {
+      "label": "Service strip's name (screen readers)",
+      "secure": "Checkout item heading",
+      "secure_text": "Checkout item text (never names payment methods)",
+      "returns": "Refund policy item heading",
+      "returns_link": "Refund policy item link",
+      "questions": "Support item heading",
+      "shipping": "Shipping item heading",
+      "ships_to": "Shipping item text for several countries; {count} is filled in",
+      "ships_within": "Shipping item text for one country; {country} is filled in"
+    },
+    "label": "Store services",
+    "secure": "Secure checkout",
+    "secure_text": "Your details are encrypted at checkout.",
+    "returns": "Returns",
+    "returns_link": "Read our refund policy",
+    "questions": "Questions?",
+    "shipping": "Shipping",
+    "ships_to": {
+      "one": "We ship to {count} country",
+      "other": "We ship to {count} countries"
+    },
+    "ships_within": "We ship within {country}"
+  },
+  "back_to_top": {
+    "$label": "Back to top",
+    "$notes": {
+      "label": "Link at the foot of every page that goes back to the top"
+    },
+    "label": "Back to top"
+  }
+}

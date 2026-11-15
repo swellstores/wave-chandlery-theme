@@ -1,0 +1,12 @@
+{
+  "title": "Compare",
+  "sections": [
+    {
+      "id": "compare",
+      "type": "compare_table",
+      "props": {
+        "differences": "show"
+      }
+    }
+  ]
+}

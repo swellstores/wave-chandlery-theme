@@ -1,0 +1,10 @@
+{
+  "menus": [
+    {
+      "id": "main_menu",
+      "label": "Header",
+      "max_items": 10,
+      "child_items": { "max_items": 16, "child_items": { "max_items": 16, "child_items": false } }
+    }
+  ]
+}

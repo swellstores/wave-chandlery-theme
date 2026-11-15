@@ -1,0 +1,38 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "heading",
+      "type": "category_heading",
+      "props": {
+        "collection": "current",
+        "show_image": "show"
+      }
+    },
+    {
+      "id": "subcategories",
+      "type": "category_tiles",
+      "props": {
+        "source": "subcategories",
+        "collection": "current",
+        "collections": null,
+        "size": "small"
+      }
+    },
+    {
+      "id": "products",
+      "type": "dense_grid",
+      "props": {
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 36
+        },
+        "columns": "4",
+        "filters": "beside",
+        "show_sort": "show",
+        "show_count": "show"
+      }
+    }
+  ]
+}

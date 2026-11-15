@@ -1,0 +1,60 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Product cards",
+      "fields": [
+        {
+          "id": "card_label", "label": "Line above the product name", "type": "text", "default": "Brand",
+          "description": "The name of a product attribute, such as Brand. Leave it empty for no line."
+        },
+        { "id": "card_photo_hover", "label": "Show the second photo on hover", "type": "toggle", "default": true },
+        {
+          "id": "card_quick_add", "label": "Quick add", "type": "toggle", "default": true,
+          "description": "An Add button on each card. A product with options gets a Choose options link instead."
+        },
+        {
+          "id": "card_stock", "label": "Stock line", "type": "toggle", "default": true,
+          "description": "In stock, low stock, sold out or pre-order, when the product tracks stock."
+        },
+        {
+          "id": "card_sale_badge", "label": "Sale badge", "type": "select", "default": "percent",
+          "options": [
+            { "value": "percent", "label": "Percent off" },
+            { "value": "word", "label": "The word Sale" },
+            { "value": "none", "label": "None" }
+          ]
+        },
+        {
+          "id": "card_rating", "label": "Star rating", "type": "toggle", "default": true,
+          "description": "Shown when a reviews app gives products a rating."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Category and search pages",
+      "fields": [
+        {
+          "id": "list_view", "label": "Products open as", "type": "select", "default": "grid",
+          "options": [
+            { "value": "grid", "label": "A grid" },
+            { "value": "list", "label": "A list with specs" }
+          ],
+          "description": "Shoppers can switch between the two."
+        },
+        {
+          "id": "compare", "label": "Compare ticks", "type": "toggle", "default": false,
+          "description": "Ticked products open the compare page (a content page using the compare template)."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
+      ]
+    }
+  ]
+}

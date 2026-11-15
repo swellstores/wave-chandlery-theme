@@ -1,0 +1,17 @@
+{
+  "title": "Categories",
+  "sections": [
+    {
+      "id": "categories",
+      "type": "category_tiles",
+      "props": {
+        "heading": "Categories",
+        "source": "categories",
+        "collection": null,
+        "collections": { "from": "top", "limit": 24 },
+        "size": "medium",
+        "page_list": "yes"
+      }
+    }
+  ]
+}
