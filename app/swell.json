@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A search-first theme for large catalogs: electronics, parts, hardware",
-  "full_description": "A theme for large catalogs (electronics, parts, hardware, home goods): search-first header with a category mega menu, dense product grids with filters beside them, quick add, compare, specifications and volume pricing.",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
@@ -23,7 +22,6 @@
         "mega_menu",
         "filters",
         "quick_add",
-        "compare",
         "volume_pricing"
       ],
       "catalog_sizes": [
