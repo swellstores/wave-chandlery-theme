@@ -2,9 +2,9 @@ import { Container, Icon, Image, sectionColours } from 'ui-kit';
 
 // Up to three merchant banners for deals and departments: the first large, the others stacked beside it (all stacked on
 // a phone). Each is its image with its words on a solid panel at its foot, so they read on any photo, and links as a
-// whole. A banner without an image shows the theme's placeholder art (in the store's colours), so a new store looks
+// whole. A banner without an image shows the theme's placeholder art (in the store's colors), so a new store looks
 // finished before it has photos. Each banner's words sit on the page's surface or a band of the accent or the darkest
-// colour. Nothing without a banner that has a heading or an image.
+// color. Nothing without a banner that has a heading or an image.
 export const schema = {
   label: 'Promo banners',
   fields: [
@@ -17,14 +17,14 @@ export const schema = {
         { id: 'text', type: 'text', label: 'Text' },
         { id: 'link_label', type: 'text', label: 'Link label' },
         { id: 'link_href', type: 'url', label: 'Link' },
-        { id: 'tone', type: 'select', label: 'Colour', options: ['muted', 'accent', 'dark'], default: 'muted' },
+        { id: 'tone', type: 'select', label: 'Color', options: ['muted', 'accent', 'dark'], default: 'muted' },
         { id: 'icon', type: 'select', label: 'Art without an image (drawn in the theme\'s placeholder style)', options: ['box', 'sparkle', 'truck', 'gift', 'globe', 'compass', 'shield', 'star'], default: 'box' },
       ],
       default: [],
     },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -34,8 +34,8 @@ type Art = (typeof ART)[number];
 const artOf = (v: unknown): Art => (typeof v === 'string' && (ART as readonly string[]).includes(v) ? (v as Art) : 'box');
 type Props = { banners?: Banner[]; background_colour?: string; text_colour?: string; accent_colour?: string };
 
-// The words' panel: the theme's muted colour or a band of the accent or the darkest colour, its words in the
-// band's own colours (contrast as the theme's accent and heading colours give it).
+// The words' panel: the theme's muted color or a band of the accent or the darkest color, its words in the
+// band's own colors (contrast as the theme's accent and heading colors give it).
 function Card({ b, big, first }: { b: Banner; big: boolean; first: boolean }) {
   const tone = b.tone === 'accent' || b.tone === 'dark' ? b.tone : 'muted';
   const plain = tone === 'muted';

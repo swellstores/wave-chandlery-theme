@@ -19,9 +19,9 @@ export const schema = {
     },
     { id: 'ends', type: 'text', label: 'Last day (YYYY-MM-DD; empty: no end)' },
     { id: 'show_end', type: 'select', label: 'Show the last day', options: ['show', 'hide'], default: 'show' },
-    { id: 'tone', type: 'select', label: 'Colour', options: ['highlight', 'accent', 'dark'], default: 'highlight' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'tone', type: 'select', label: 'Color', options: ['highlight', 'accent', 'dark'], default: 'highlight' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

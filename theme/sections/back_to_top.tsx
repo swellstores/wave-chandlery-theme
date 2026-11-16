@@ -9,9 +9,9 @@ import type { Translate } from 'ui-kit';
 export const schema = {
   label: 'Back to top',
   fields: [
-    { id: 'tone', type: 'select', label: 'Colour', options: ['plain', 'dark'], default: 'plain' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'tone', type: 'select', label: 'Color', options: ['plain', 'dark'], default: 'plain' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
