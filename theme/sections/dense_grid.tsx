@@ -234,7 +234,7 @@ function Title({ p, level, size }: { p: ProductData; level: 2 | 3; size: string 
 function Card({ p, t, look, priority, level }: Item) {
   return (
     <article className="uk-card-frame ch-card" style={{ display: 'flex', flexDirection: 'column', gap: 6, width: '100%', minWidth: 0, background: 'var(--uk-color-surface)' }}>
-      <Photo p={p} t={t} sizes="(max-width: 600px) 50vw, (max-width: 1200px) 25vw, 220px" priority={priority} look={look} className="ch-photo" />
+      <Photo p={p} t={t} sizes="(max-width: 600px) calc(50vw - 54px), (max-width: 1200px) 25vw, 220px" priority={priority} look={look} className="ch-photo" />
       <div className="ch-mid" style={{ display: 'contents' }}>
         {look.brand ? <Brand p={p} name={look.brand} /> : null}
         <Title p={p} level={level} size="var(--uk-text-sm)" />
