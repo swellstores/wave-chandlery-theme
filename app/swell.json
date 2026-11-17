@@ -2,7 +2,7 @@
   "id": "chandlery",
   "name": "Chandlery",
   "type": "theme",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A search-first theme for large catalogs: electronics, parts, hardware",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
@@ -31,7 +31,7 @@
         "lots"
       ],
       "best_for": "Large catalogs: electronics, parts, hardware and home goods",
-      "demo_url": "https://ohmstead-demo--3grxo7hc.swell.store/__demo"
+      "demo_url": "https://ohmstead-demo--3grxo7hc--preview.swell.store/__demo"
     }
   }
 }
