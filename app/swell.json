@@ -1,37 +1,37 @@
 {
-  "id": "chandlery",
-  "name": "Chandlery",
-  "type": "theme",
-  "version": "1.0.2",
-  "description": "A search-first theme for large catalogs: electronics, parts, hardware",
-  "support_email": "support@swell.is",
-  "documentation_url": "https://developers.swell.is/app-guides/wave",
-  "preview_src": "assets/preview.png",
-  "preview_mobile_src": "assets/preview-mobile.png",
-  "theme": {
-    "storefront": {
-      "app": "wave"
-    },
-    "listing": {
-      "industries": [
-        "electronics",
-        "home"
-      ],
-      "styles": [
-        "utilitarian"
-      ],
-      "features": [
-        "mega_menu",
-        "filters",
-        "quick_add",
-        "volume_pricing"
-      ],
-      "catalog_sizes": [
-        "some",
-        "lots"
-      ],
-      "best_for": "Large catalogs: electronics, parts, hardware and home goods",
-      "demo_url": "https://ohmstead-demo--3grxo7hc--preview.swell.store/__demo"
-    }
-  }
+	"id": "chandlery",
+	"name": "Chandlery",
+	"type": "theme",
+	"version": "1.0.3",
+	"description": "A search-first theme for large catalogs: electronics, parts, hardware",
+	"support_email": "support@swell.is",
+	"documentation_url": "https://developers.swell.is/app-guides/wave",
+	"preview_src": "assets/preview.png",
+	"preview_mobile_src": "assets/preview-mobile.png",
+	"theme": {
+		"storefront": {
+			"app": "wave"
+		},
+		"listing": {
+			"industries": [
+				"electronics",
+				"home"
+			],
+			"styles": [
+				"utilitarian"
+			],
+			"features": [
+				"mega_menu",
+				"filters",
+				"quick_add",
+				"volume_pricing"
+			],
+			"catalog_sizes": [
+				"some",
+				"lots"
+			],
+			"best_for": "Large catalogs: electronics, parts, hardware and home goods",
+			"demo_url": "https://ohmstead-demo--3grxo7hc--preview.swell.store/__demo"
+		}
+	}
 }
