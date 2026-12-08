@@ -17,3 +17,5 @@ Chandlery is a theme for big catalogs, where shoppers search, filter and compare
 **Fast and accessible.** Chandlery sends no JavaScript of its own: the menu, filters, sort, quick add and the cart's order note are plain links and forms. The default colors meet WCAG AA contrast.
 
 **Good to know.** Filters, specs, brand lines and quantity prices come from the attributes and prices you set up in Swell, so a well-structured catalog matters. There is no quick view, image zoom or recently viewed list, cards show no color swatches or exact stock counts, and the search page has no filters. Back-in-stock alerts, popups and reviews come from apps.
+
+**Free and open source.** Chandlery costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-chandlery-theme) under the MIT license.
