@@ -10,7 +10,7 @@ import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 export const schema = {
   label: 'Compare products',
   fields: [
-    { id: 'heading', type: 'text', label: 'Heading (empty: the page\'s title)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the page\'s title.' },
     { id: 'products', type: 'product_list', label: 'Products', max: 4 },
     { id: 'differences', type: 'select', label: 'Mark rows that differ', options: ['show', 'hide'], default: 'show' },
   ],

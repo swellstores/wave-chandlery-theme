@@ -16,7 +16,7 @@ export const schema = {
     { id: 'collection', type: 'collection', label: 'Subcategories of', default: 'current' },
     { id: 'collections', type: 'collection_list', label: 'Store categories', max: 24, default: { from: 'top', limit: 12 } },
     { id: 'size', type: 'select', label: 'Tile size', options: ['small', 'medium'], default: 'small' },
-    { id: 'page_list', type: 'select', label: 'The categories page\'s own list (its heading is the page\'s)', options: ['no', 'yes'], default: 'no' },
+    { id: 'page_list', type: 'select', label: 'The categories page\'s own list', help: 'Its heading is the page\'s.', options: ['no', 'yes'], default: 'no' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

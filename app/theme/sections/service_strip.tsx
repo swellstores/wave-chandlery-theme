@@ -11,7 +11,7 @@ const ICONS = ['truck', 'return', 'shield', 'chat', 'phone', 'mail', 'clock', 'b
 export const schema = {
   label: 'Service strip',
   fields: [
-    { id: 'auto', type: 'select', label: 'Store facts (checkout, refunds, contact, shipping)', options: ['show', 'hide'], default: 'show' },
+    { id: 'auto', type: 'select', label: 'Store facts', help: 'Includes checkout, refunds, contact and shipping.', options: ['show', 'hide'], default: 'show' },
     {
       id: 'items', type: 'list', label: 'Your own items', max: 4,
       item: [

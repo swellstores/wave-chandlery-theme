@@ -18,7 +18,7 @@ export const schema = {
         { id: 'link_label', type: 'text', label: 'Link label' },
         { id: 'link_href', type: 'url', label: 'Link' },
         { id: 'tone', type: 'select', label: 'Color', options: ['muted', 'accent', 'dark'], default: 'muted' },
-        { id: 'icon', type: 'select', label: 'Art without an image (drawn in the theme\'s placeholder style)', options: ['box', 'sparkle', 'truck', 'gift', 'globe', 'compass', 'shield', 'star'], default: 'box' },
+        { id: 'icon', type: 'select', label: 'Art without an image', help: 'Drawn in the theme\'s placeholder style.', options: ['box', 'sparkle', 'truck', 'gift', 'globe', 'compass', 'shield', 'star'], default: 'box' },
       ],
       default: [],
     },

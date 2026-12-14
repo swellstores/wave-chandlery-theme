@@ -8,7 +8,7 @@ export const schema = {
   label: 'Specifications',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the store text\'s)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the heading from Store text.' },
     { id: 'columns', type: 'select', label: 'Columns', options: ['two', 'one'], default: 'two' },
   ],
 } as const;

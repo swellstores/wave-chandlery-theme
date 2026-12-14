@@ -9,7 +9,7 @@ export const schema = {
   label: 'Promotion bar',
   fields: [
     {
-      id: 'messages', type: 'list', label: 'Messages (after the store-wide announcement, when there is one)', max: 4,
+      id: 'messages', type: 'list', label: 'Messages', help: 'Shown after the store-wide announcement, when there is one.', max: 4,
       item: [
         { id: 'text', type: 'text', label: 'Text' },
         { id: 'link_label', type: 'text', label: 'Link label' },
@@ -17,7 +17,7 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'ends', type: 'text', label: 'Last day (YYYY-MM-DD; empty: no end)' },
+    { id: 'ends', type: 'text', label: 'Last day', help: 'Write it as YYYY-MM-DD. Leave empty for no end date.' },
     { id: 'show_end', type: 'select', label: 'Show the last day', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Color', options: ['highlight', 'accent', 'dark'], default: 'highlight' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

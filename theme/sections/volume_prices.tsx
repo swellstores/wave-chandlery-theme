@@ -9,7 +9,7 @@ export const schema = {
   label: 'Volume pricing',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the store text\'s)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the heading from Store text.' },
     { id: 'show_note', type: 'select', label: 'Line under the table', options: ['show', 'hide'], default: 'show' },
   ],
 } as const;
