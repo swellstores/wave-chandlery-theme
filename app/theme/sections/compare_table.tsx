@@ -3,15 +3,15 @@ import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 
 // Products side by side (at most 4): a column each with its photo, name, price, stock and its Add button or a link to
 // choose options, then a row per attribute any of them has (Swell's visible attributes), a row whose values differ
-// marked. The products are the ones chosen here (a fixed comparison), or, once the core gives product lists a source
-// from the page's query, the ones the shopper ticked on a product list (/pages/compare?ids=…). Without products it
-// says how to choose some, with a link to all products. Narrow screens scroll the table sideways, the row names
-// staying in view (the scroller is positioned, so the visually hidden words in its cells stay inside it).
+// marked. The products are, by default, the ones the shopper ticked on a product list: the page's address names them
+// (/pages/compare?products=…, the core's url_products source); or ones the merchant chooses here (a fixed comparison).
+// Without products it says how to choose some, with a link to all products. Narrow screens scroll the table sideways,
+// the row names staying in view (the scroller is positioned, so the visually hidden words in its cells stay inside it).
 export const schema = {
   label: 'Compare products',
   fields: [
     { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the page\'s title.' },
-    { id: 'products', type: 'product_list', label: 'Products', max: 4 },
+    { id: 'products', type: 'product_list', label: 'Products', help: 'The products shoppers tick to compare, or ones you choose.', max: 4, default: { from: 'url_products', limit: 4 } },
     { id: 'differences', type: 'select', label: 'Mark rows that differ', options: ['show', 'hide'], default: 'show' },
   ],
 } as const;

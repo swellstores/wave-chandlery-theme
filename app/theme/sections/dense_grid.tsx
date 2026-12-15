@@ -13,7 +13,7 @@ import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 //   Add button, a plain form posting to /cart/add at its least quantity (the platform script opens the cart drawer with
 //   the line already shown); any other product that can be bought gets "Choose options", a link to its page. A product
 //   sold from a minimum or in multiples says so.
-//   Compare (the theme setting, on the page's own list): each card's tick belongs (form=) to one GET form after the list, which opens /pages/compare?ids=… (a
+//   Compare (the theme setting, on the page's own list): each card's tick belongs (form=) to one GET form after the list, which opens /pages/compare?products=… (a
 //   content page "compare" with the compare template; forms can't nest inside the quick add forms).
 //   Filters beside: after the list in the page's order, drawn on the left. From 900 px wide they stay in view (under the
 //   header, when it stays in view) while the list scrolls (scrolling inside when they are taller than the window). Narrower, they are hidden until the bar's
@@ -146,7 +146,7 @@ function Quantity({ p, t }: { p: ProductData; t: Translate }) {
 function CompareTick({ p, t, form }: { p: ProductData; t: Translate; form: string }) {
   return (
     <label className="uk-check" style={{ gap: 6, fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)', cursor: 'pointer' }}>
-      <input type="checkbox" name="ids" value={p.slug} form={form} aria-label={t('catalog.compare_named', { name: p.name })} style={{ width: 16, height: 16 }} />
+      <input type="checkbox" name="products" value={p.slug} form={form} aria-label={t('catalog.compare_named', { name: p.name })} style={{ width: 16, height: 16 }} />
       {t('catalog.compare')}
     </label>
   );
