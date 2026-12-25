@@ -101,6 +101,9 @@ function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Tra
   const groups = children.filter((c) => kids(c).length);
   const tile = promo && (promo.heading || promo.image?.url) ? promo : null;
   const to = { all: safeUrl(item.url ?? undefined), tile: safeUrl(tile?.link_href) };
+  // "Shop all Cable"; "Shop all" for an item whose name the words already say (Shop)
+  const every = t('mega.shop_all', { name: '' }).trim();
+  const all = ` ${every} `.toLowerCase().includes(` ${item.name.toLowerCase()} `) ? every : t('mega.shop_all', { name: item.name });
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: '100%', zIndex: 40, maxHeight: 'min(72vh, 640px)', overflowY: 'auto', background: 'var(--uk-color-surface)', borderTop: '1px solid var(--uk-color-line)', borderBottom: '2px solid var(--uk-color-line-strong)' }}>
       <Container>
@@ -108,7 +111,7 @@ function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Tra
           <div style={{ flex: '999 1 420px', display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 180px), 1fr))', alignContent: 'start', gap: '20px 32px' }}>
             {to.all && t('mega.shop_all') ? (
               <p style={{ gridColumn: '1 / -1', margin: 0 }}>
-                <a className="uk-link" href={to.all}>{t('mega.shop_all', { name: item.name })}</a>
+                <a className="uk-link" href={to.all}>{all}</a>
               </p>
             ) : null}
             {leaves.length ? (
@@ -175,16 +178,16 @@ export default function MegaMenu({ t, site, menu, promos, ...colours }: Props) {
                     alt={logo.alt || name || t('navigation.home') || 'Home'}
                     width={mark.w}
                     height={mark.h}
-                    style={{ display: 'block', width: width ? `min(${width}px, 100%)` : 'auto', height: 'auto', maxHeight: 'min(48px, 11vw)', objectFit: 'contain', objectPosition: 'left center' }}
+                    style={{ display: 'block', width: width ? `min(${width}px, 100%)` : 'auto', height: 'auto', maxHeight: 'min(48px, 11vw)', objectFit: 'contain', objectPosition: 'calc(50% - 50% * var(--uk-dir, 1)) center' }}
                   />
                 ) : name}
               </a>
             ) : null}
-            <form action="/search" role="search" aria-label={searchLabel} style={{ flex: '1 1 auto', display: 'flex', justifyContent: 'flex-end', maxWidth: 760, marginLeft: 'auto' }}>
+            <form action="/search" role="search" aria-label={searchLabel} style={{ flex: '1 1 auto', display: 'flex', justifyContent: 'flex-end', maxWidth: 760, marginInlineStart: 'auto' }}>
               <span className="uk-hide-sm" style={{ flex: 1, display: 'flex' }}>
                 <input
                   className="uk-input" type="search" name="q" aria-label={t('search.field') || searchLabel} placeholder={t('search.field') || undefined} data-site-suggest=""
-                  style={{ minHeight: 44, padding: '0 14px', borderRight: 0, borderRadius: 'var(--uk-radius-sm) 0 0 var(--uk-radius-sm)' }}
+                  style={{ minHeight: 44, padding: '0 14px', borderInlineEnd: 0, borderRadius: 0, borderStartStartRadius: 'var(--uk-radius-sm)', borderEndStartRadius: 'var(--uk-radius-sm)' }}
                 />
               </span>
               <button type="submit" aria-label={searchLabel} className="uk-button uk-button--primary" style={{ flex: 'none', minHeight: 44, width: 48, padding: 0, borderRadius: 'var(--uk-radius-sm)' }}>

@@ -46,7 +46,8 @@ export default function CategoryTiles({ t, site, heading, link_label, link_href,
     : (Array.isArray(collections) ? collections : []).map((c) => ({ key: c.id, name: c.name, url: c.url, image: c.image, count: countOf(c) }));
   const shown = tiles.filter((c) => c && typeof c.name === 'string' && c.name);
   if (!shown.length && !(own && t('collection.no_categories'))) return null;
-  const least = size === 'medium' ? 'min(180px, calc(50% - 6px))' : 'min(120px, calc(33.33% - 8px))';
+  // three to a row on a phone, two on one so narrow that a word like "Outerwear" would break
+  const least = size === 'medium' ? 'min(180px, calc(50% - 6px))' : 'min(120px, max(92px, calc(33.33% - 8px)))';
   return (
     <section style={{ padding: own ? 'var(--uk-space-7) 0 var(--uk-section-sm)' : 'var(--uk-space-6) 0', background: tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(colours) }}>
       <Container>

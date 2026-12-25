@@ -26,8 +26,8 @@ function Table({ rows, t, caption, alone }: { rows: Row[]; t: Translate; caption
       <tbody>
         {rows.map((r, i) => (
           <tr key={r.id} style={{ background: i % 2 ? undefined : 'var(--uk-color-muted-bg)' }}>
-            <th scope="row" style={{ width: '42%', padding: '9px 12px', textAlign: 'left', verticalAlign: 'top', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{r.name}</th>
-            <td style={{ padding: '9px 12px', verticalAlign: 'top', color: 'var(--uk-color-ink)', overflowWrap: 'anywhere' }}>{r.values.join(', ')}</td>
+            <th scope="row" style={{ width: '42%', padding: '9px 12px', textAlign: 'start', verticalAlign: 'top', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{r.name}</th>
+            <td style={{ padding: '9px 12px', verticalAlign: 'top', color: 'var(--uk-color-ink)', overflowWrap: 'anywhere' }}><bdi>{r.values.join(', ')}</bdi></td>
           </tr>
         ))}
       </tbody>

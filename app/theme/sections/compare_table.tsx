@@ -34,7 +34,7 @@ function stockText(p: ProductData, t: Translate): string {
 
 // A cell's value, or a dash read as "Not listed".
 function Value({ text, t }: { text: string; t: Translate }) {
-  if (text) return <>{text}</>;
+  if (text) return <bdi>{text}</bdi>;
   return (
     <>
       <span aria-hidden="true" style={{ color: 'var(--uk-color-text-subtle)' }}>–</span>
@@ -84,9 +84,9 @@ export default function CompareTable({ t, site, heading, products, differences }
               </colgroup>
               <thead>
                 <tr>
-                  <th scope="col" style={{ position: 'sticky', left: 0, zIndex: 1, padding: 12, textAlign: 'left', verticalAlign: 'bottom', background: 'var(--uk-color-surface)', borderBottom: '2px solid var(--uk-color-line-strong)', fontWeight: 600 }}>{t('compare.product')}</th>
+                  <th scope="col" style={{ position: 'sticky', insetInlineStart: 0, zIndex: 1, padding: 12, textAlign: 'start', verticalAlign: 'bottom', background: 'var(--uk-color-surface)', borderBottom: '2px solid var(--uk-color-line-strong)', fontWeight: 600 }}>{t('compare.product')}</th>
                   {items.map((p) => (
-                    <th key={p.id} scope="col" style={{ padding: 12, textAlign: 'left', verticalAlign: 'top', fontWeight: 400, background: 'var(--uk-color-surface)', borderBottom: '2px solid var(--uk-color-line-strong)', borderLeft: '1px solid var(--uk-color-line)' }}>
+                    <th key={p.id} scope="col" style={{ padding: 12, textAlign: 'start', verticalAlign: 'top', fontWeight: 400, background: 'var(--uk-color-surface)', borderBottom: '2px solid var(--uk-color-line-strong)', borderInlineStart: '1px solid var(--uk-color-line)' }}>
                       <div style={{ display: 'grid', gap: 8 }}>
                         <a href={p.url} tabIndex={-1} aria-hidden="true" className="uk-media" style={{ aspectRatio: '1 / 1', maxWidth: 160, background: 'var(--uk-color-surface)' }}>
                           {p.image ? <Image image={p.image} alt="" sizes="160px" /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={36} /></span>}
@@ -106,12 +106,12 @@ export default function CompareTable({ t, site, heading, products, differences }
                   const differs = mark && new Set(r.cells.map((c) => c.toLowerCase())).size > 1;
                   return (
                     <tr key={r.key}>
-                      <th scope="row" style={{ position: 'sticky', left: 0, zIndex: 1, padding: '10px 12px', textAlign: 'left', verticalAlign: 'top', fontWeight: 600, color: 'var(--uk-color-heading)', background: differs ? 'var(--uk-color-accent-soft)' : 'var(--uk-color-muted-bg)', borderBottom: '1px solid var(--uk-color-line)', overflowWrap: 'anywhere' }}>
+                      <th scope="row" style={{ position: 'sticky', insetInlineStart: 0, zIndex: 1, padding: '10px 12px', textAlign: 'start', verticalAlign: 'top', fontWeight: 600, color: 'var(--uk-color-heading)', background: differs ? 'var(--uk-color-accent-soft)' : 'var(--uk-color-muted-bg)', borderBottom: '1px solid var(--uk-color-line)', overflowWrap: 'anywhere' }}>
                         {r.name}
                         {differs && t('compare.differs') ? <span className="uk-visually-hidden">{` (${t('compare.differs')})`}</span> : null}
                       </th>
                       {r.cells.map((c, i) => (
-                        <td key={i} style={{ padding: '10px 12px', verticalAlign: 'top', background: differs ? 'var(--uk-color-accent-soft)' : undefined, borderBottom: '1px solid var(--uk-color-line)', borderLeft: '1px solid var(--uk-color-line)', overflowWrap: 'anywhere' }}>
+                        <td key={i} style={{ padding: '10px 12px', verticalAlign: 'top', background: differs ? 'var(--uk-color-accent-soft)' : undefined, borderBottom: '1px solid var(--uk-color-line)', borderInlineStart: '1px solid var(--uk-color-line)', overflowWrap: 'anywhere' }}>
                           <Value text={c} t={t} />
                         </td>
                       ))}

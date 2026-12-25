@@ -34,8 +34,8 @@ export const styles = `
 }
 & .ch-view label { display: inline-grid; place-items: center; width: 36px; height: 32px; border: 1px solid var(--uk-color-line-strong); color: var(--uk-color-text-muted); cursor: pointer; }
 & .ch-view label:hover { color: var(--uk-color-heading); }
-& .ch-view label:first-of-type { border-radius: var(--uk-radius-sm) 0 0 var(--uk-radius-sm); }
-& .ch-view label:last-of-type { margin-left: -1px; border-radius: 0 var(--uk-radius-sm) var(--uk-radius-sm) 0; }
+& .ch-view label:first-of-type { border-start-start-radius: var(--uk-radius-sm); border-end-start-radius: var(--uk-radius-sm); }
+& .ch-view label:last-of-type { margin-inline-start: -1px; border-start-end-radius: var(--uk-radius-sm); border-end-end-radius: var(--uk-radius-sm); }
 & .ch-view input:checked + label { position: relative; border-color: var(--uk-color-accent); background: var(--uk-color-accent-soft); color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .ch-view input:focus-visible + label { position: relative; outline: 2px solid var(--uk-color-accent); outline-offset: 2px; }
 &:has(.ch-view-list:checked) .ch-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 0 !important; border-top: 1px solid var(--uk-color-line); }
@@ -164,7 +164,7 @@ function Facts({ p }: { p: ProductData }) {
       {facts.map((a) => (
         <div key={a.id} style={{ display: 'flex', gap: 4 }}>
           <dt style={{ fontWeight: 600 }}>{a.name}:</dt>
-          <dd style={{ margin: 0 }}>{a.values.join(', ')}</dd>
+          <dd style={{ margin: 0 }}><bdi>{a.values.join(', ')}</bdi></dd>
         </div>
       ))}
     </dl>
@@ -190,7 +190,7 @@ function Photo({ p, t, sizes, priority, look, className }: { p: ProductData; t: 
       <span className="uk-media" style={{ display: 'grid', aspectRatio: '1 / 1', background: 'var(--uk-color-surface)' }}>
         {p.image ? <Image image={p.image} alt="" sizes={sizes} priority={priority} /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={40} /></span>}
         {second ? <span className="uk-card-alt"><Image image={second} alt="" sizes={sizes} /></span> : null}
-        {sold && t('product.sold_out') ? <span className="uk-card-badges"><Badge>{t('product.sold_out')}</Badge></span> : sale ? <span className="uk-card-badges"><span className="uk-badge" style={{ background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)' }}>{sale}</span></span> : null}
+        {sold && t('product.sold_out') ? <span className="uk-card-badges"><Badge>{t('product.sold_out')}</Badge></span> : sale ? <span className="uk-card-badges"><span className="uk-badge" style={{ background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)' }}><bdi>{sale}</bdi></span></span> : null}
       </span>
     </a>
   );
@@ -493,11 +493,11 @@ export default function DenseGrid(p: Props) {
         {beside ? (
           <div className="ch-layout" style={{ display: 'flex', flexDirection: 'row-reverse', flexWrap: 'wrap', alignItems: 'flex-start', gap: 'var(--uk-space-6)' }}>
             {results}
-            <aside id={`${anchor}-filters`} className="ch-aside" tabIndex={-1} aria-label={t('filter.button') || undefined} style={{ flex: '1 1 220px', paddingRight: 4 }}>
+            <aside id={`${anchor}-filters`} className="ch-aside" tabIndex={-1} aria-label={t('filter.button') || undefined} style={{ flex: '1 1 220px', paddingInlineEnd: 4 }}>
               <p style={{ display: 'flex', alignItems: 'center', gap: 8, margin: '0 0 var(--uk-space-4)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>
                 <Icon name="sliders" size={18} />
                 {t('filter.button')}
-                {t('common.close') ? <a href={`#${anchor}`} className="uk-link ch-aside-close" style={{ marginLeft: 'auto', fontSize: 'var(--uk-text-sm)', fontWeight: 500 }}>{t('common.close')}</a> : null}
+                {t('common.close') ? <a href={`#${anchor}`} className="uk-link ch-aside-close" style={{ marginInlineStart: 'auto', fontSize: 'var(--uk-text-sm)', fontWeight: 500 }}>{t('common.close')}</a> : null}
               </p>
               {form}
             </aside>

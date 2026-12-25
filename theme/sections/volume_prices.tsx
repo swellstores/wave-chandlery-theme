@@ -41,9 +41,9 @@ export default function VolumePrices({ t, product, heading, show_note }: Props) 
           <table style={{ width: '100%', marginTop: 'var(--uk-space-3)', borderCollapse: 'collapse', fontSize: 'var(--uk-text-sm)', fontVariantNumeric: 'tabular-nums' }}>
             <thead>
               <tr style={{ borderBottom: '2px solid var(--uk-color-line-strong)' }}>
-                <th scope="col" style={{ padding: '8px 10px', textAlign: 'left', fontWeight: 600 }}>{t('tiers.quantity')}</th>
-                <th scope="col" style={{ padding: '8px 10px', textAlign: 'right', fontWeight: 600 }}>{t('tiers.each')}</th>
-                <th scope="col" style={{ padding: '8px 10px', textAlign: 'right', fontWeight: 600 }}>{t('tiers.saving')}</th>
+                <th scope="col" style={{ padding: '8px 10px', textAlign: 'start', fontWeight: 600 }}>{t('tiers.quantity')}</th>
+                <th scope="col" style={{ padding: '8px 10px', textAlign: 'end', fontWeight: 600 }}>{t('tiers.each')}</th>
+                <th scope="col" style={{ padding: '8px 10px', textAlign: 'end', fontWeight: 600 }}>{t('tiers.saving')}</th>
               </tr>
             </thead>
             <tbody>
@@ -51,9 +51,9 @@ export default function VolumePrices({ t, product, heading, show_note }: Props) 
                 const save = base > 0 && r.price.amount < base ? Math.round((1 - r.price.amount / base) * 100) : 0;
                 return (
                   <tr key={i} style={{ borderBottom: '1px solid var(--uk-color-line)' }}>
-                    <th scope="row" style={{ padding: '8px 10px', textAlign: 'left', fontWeight: 500 }}>{band(r)}</th>
-                    <td style={{ padding: '8px 10px', textAlign: 'right', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{r.price.formatted}</td>
-                    <td style={{ padding: '8px 10px', textAlign: 'right', fontWeight: 600, color: save ? 'var(--uk-color-success, #15803d)' : 'var(--uk-color-text-subtle)' }}>{save ? `${save}%` : <span aria-hidden="true">–</span>}</td>
+                    <th scope="row" style={{ padding: '8px 10px', textAlign: 'start', fontWeight: 500 }}>{band(r)}</th>
+                    <td style={{ padding: '8px 10px', textAlign: 'end', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{r.price.formatted}</td>
+                    <td style={{ padding: '8px 10px', textAlign: 'end', fontWeight: 600, color: save ? 'var(--uk-color-success, #15803d)' : 'var(--uk-color-text-subtle)' }}>{save ? `${save}%` : <span aria-hidden="true">–</span>}</td>
                   </tr>
                 );
               })}

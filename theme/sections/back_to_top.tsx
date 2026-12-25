@@ -24,7 +24,7 @@ export default function BackToTop({ t, tone, ...colours }: Props) {
     <div style={{ background: dark ? 'var(--uk-color-heading)' : 'var(--uk-color-surface)', color: dark ? 'var(--uk-color-bg)' : 'var(--uk-color-accent-text, var(--uk-color-accent))', borderTop: dark ? undefined : '1px solid var(--uk-color-line)', ...sectionColours(colours, 'accent') }}>
       <Container>
         <a href="#main-content" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, color: 'inherit', fontSize: 'var(--uk-text-sm)', fontWeight: 600, textDecoration: 'none' }}>
-          <span aria-hidden="true" style={{ display: 'inline-flex', transform: 'rotate(-90deg)' }}><Icon name="arrow" size={16} /></span>
+          <span aria-hidden="true" style={{ display: 'inline-flex', transform: 'rotate(calc(-90deg * var(--uk-dir, 1)))' }}><Icon name="arrow" size={16} /></span>
           {t('back_to_top.label')}
         </a>
       </Container>

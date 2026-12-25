@@ -89,7 +89,7 @@ export default function ServiceStrip({ t, site, auto, items, tone, ...colours }:
   return (
     <section aria-label={t('service.label') || undefined} style={{ padding: 'var(--uk-space-6) 0', background: tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', borderTop: '1px solid var(--uk-color-line)', ...sectionColours(colours) }}>
       <Container>
-        <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, calc(50% - 8px)), 1fr))', gap: 'var(--uk-space-5) var(--uk-space-4)', margin: 0, padding: 0, listStyle: 'none' }}>
+        <ul style={{ display: 'grid', gridTemplateColumns: list.length === 4 ? 'repeat(auto-fit, minmax(min(50% - 8px, max(220px, (928px - 100%) * 999)), 1fr))' : 'repeat(auto-fit, minmax(min(220px, calc(50% - 8px)), 1fr))', gap: 'var(--uk-space-5) var(--uk-space-4)', margin: 0, padding: 0, listStyle: 'none' }}>
           {list.map((item) => <li key={item.key}><Entry item={item} /></li>)}
         </ul>
       </Container>
