@@ -28,7 +28,7 @@ export const schema = {
   ],
 } as const;
 
-type Banner = { image?: { url: string; alt?: string } | null; eyebrow?: string; heading?: string; text?: string; link_label?: string; link_href?: string; tone?: string; icon?: string };
+type Banner = { image?: { url: string; alt?: string; focal?: { x: number; y: number } } | null; eyebrow?: string; heading?: string; text?: string; link_label?: string; link_href?: string; tone?: string; icon?: string };
 const ART = ['box', 'sparkle', 'truck', 'gift', 'globe', 'compass', 'shield', 'star'] as const;
 type Art = (typeof ART)[number];
 const artOf = (v: unknown): Art => (typeof v === 'string' && (ART as readonly string[]).includes(v) ? (v as Art) : 'box');
@@ -39,8 +39,9 @@ type Props = { banners?: Banner[]; background_colour?: string; text_colour?: str
 function Card({ b, big, first }: { b: Banner; big: boolean; first: boolean }) {
   const tone = b.tone === 'accent' || b.tone === 'dark' ? b.tone : 'muted';
   const plain = tone === 'muted';
-  const words = (
-    <span style={{ flex: 'none', display: 'grid', alignContent: 'end', gap: 4, padding: big ? 'var(--uk-space-5)' : 'var(--uk-space-4)', background: plain ? 'var(--uk-color-muted-bg)' : tone === 'accent' ? 'var(--uk-color-accent-strong)' : 'var(--uk-color-heading)', color: plain ? 'var(--uk-color-ink)' : tone === 'accent' ? 'var(--uk-color-on-accent)' : 'var(--uk-color-bg)' }}>
+  // a banner that is only a photo has no panel
+  const words = !b.eyebrow && !b.heading && !b.text && !b.link_label ? null : (
+    <span style={{ flex: 'none', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', overflowWrap: 'anywhere', alignContent: 'end', gap: 4, padding: big ? 'var(--uk-space-5)' : 'var(--uk-space-4)', background: plain ? 'var(--uk-color-muted-bg)' : tone === 'accent' ? 'var(--uk-color-accent-strong)' : 'var(--uk-color-heading)', color: plain ? 'var(--uk-color-ink)' : tone === 'accent' ? 'var(--uk-color-on-accent)' : 'var(--uk-color-bg)' }}>
       {b.eyebrow ? <span style={{ fontSize: 'var(--uk-text-xs)', fontWeight: 700, letterSpacing: '.04em', textTransform: 'uppercase', color: plain ? 'var(--uk-color-highlight)' : tone === 'accent' ? 'var(--uk-color-on-accent-muted)' : 'inherit' }}>{b.eyebrow}</span> : null}
       {b.heading ? <span style={{ fontSize: big ? 'var(--uk-heading-md)' : 'var(--uk-heading-sm)', fontWeight: 700, lineHeight: 1.15, letterSpacing: '-.01em', color: plain ? 'var(--uk-color-heading)' : 'inherit' }}>{b.heading}</span> : null}
       {b.text ? <span style={{ fontSize: 'var(--uk-text-sm)', color: plain ? 'var(--uk-color-text-muted)' : 'inherit' }}>{b.text}</span> : null}
@@ -56,7 +57,7 @@ function Card({ b, big, first }: { b: Banner; big: boolean; first: boolean }) {
     <>
       <span className="uk-media" style={{ flex: '1 1 0px', minHeight: big ? 220 : 120, borderRadius: 0 }}>
         {b.image?.url ? (
-          <Image src={b.image.url} alt={b.image.alt ?? ''} sizes={big ? '(max-width: 900px) 100vw, 60vw' : '(max-width: 900px) 100vw, 30vw'} priority={first} />
+          <Image src={b.image.url} focal={b.image.focal} alt={b.image.alt ?? ''} sizes={big ? '(max-width: 900px) 100vw, 60vw' : '(max-width: 900px) 100vw, 30vw'} priority={first} />
         ) : <Icon name={artOf(b.icon)} size={big ? 72 : 48} />}
       </span>
       {words}
@@ -74,7 +75,7 @@ export default function PromoBanners({ banners, ...colours }: Props) {
   if (!list.length) return null;
   const [first, ...rest] = list;
   return (
-    <section style={{ padding: 'var(--uk-space-6) 0', ...sectionColours(colours) }}>
+    <section style={{ padding: 'var(--uk-space-6) 0', ...sectionColours(colours), '--uk-color-highlight': colours.background_colour ? 'var(--uk-color-ink)' : undefined, '--uk-color-success': colours.background_colour ? 'var(--uk-color-ink)' : undefined }}>
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
           <div style={{ flex: '2 1 480px', display: 'flex', minHeight: rest.length ? 'min(400px, 90vw)' : 0 }}><Card b={first} big first /></div>

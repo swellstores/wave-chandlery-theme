@@ -5,8 +5,9 @@ import type { SiteInfo, Translate } from 'ui-kit';
 // it takes payments; methods are never named in words, only as logos where a theme shows them), its refund policy
 // (when it has one), how to reach it (its support phone, else email)
 // and where it ships (its shipping countries). Each fact appears only when Swell holds it. The merchant's own items
-// follow (an icon, a heading, a line and a link), or stand alone with Store facts off. Four across on wide screens,
-// two on a phone, where each item's icon sits above its words. Nothing without an item.
+// follow (an icon, a heading, a line and a link), or stand alone with Store facts off. Four across on wide screens
+// (five items stand in one row, six as three and three), two on a phone, where each item's icon sits above its words.
+// Nothing without an item.
 const ICONS = ['truck', 'return', 'shield', 'chat', 'phone', 'mail', 'clock', 'box', 'gift', 'globe', 'pin', 'check', 'star', 'sparkle'] as const;
 export const schema = {
   label: 'Service strip',
@@ -69,27 +70,28 @@ function Entry({ item }: { item: Item }) {
       <span aria-hidden="true" style={{ flex: 'none', display: 'inline-grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-md)', background: 'var(--uk-color-accent-soft)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>
         <Icon name={item.icon} size={22} />
       </span>
-      <span style={{ flex: '1 1 120px', display: 'grid', gap: 2, minWidth: 0 }}>
-        <span style={{ fontSize: 'var(--uk-text-sm)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>{item.title}</span>
-        {item.text ? <span style={{ fontSize: 'var(--uk-text-xs)', color: item.href ? 'var(--uk-color-accent-text, var(--uk-color-accent))' : 'var(--uk-color-text-muted)', textDecoration: item.href ? 'underline' : undefined, textUnderlineOffset: 3, overflowWrap: 'anywhere' }}>{item.text}</span> : null}
+      <span style={{ flex: '1 1 120px', display: 'grid', alignContent: 'center', gap: 2, minWidth: 0, minHeight: 40, overflowWrap: 'anywhere' }}>
+        {item.title ? <span style={{ fontSize: 'var(--uk-text-sm)', fontWeight: 700, color: 'var(--uk-color-heading)', textDecoration: item.href && !item.text ? 'underline' : undefined, textUnderlineOffset: 3 }}>{item.title}</span> : null}
+        {item.text ? <span style={{ fontSize: 'var(--uk-text-xs)', color: item.href ? 'var(--uk-color-accent-text, var(--uk-color-accent))' : 'var(--uk-color-text-muted)', textDecoration: item.href ? 'underline' : undefined, textUnderlineOffset: 3 }}>{item.text}</span> : null}
       </span>
     </>
   );
   return item.href ? (
-    <a href={item.href} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px 12px', color: 'inherit', textDecoration: 'none' }}>{body}</a>
+    <a href={item.href} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start', gap: '8px 12px', color: 'inherit', textDecoration: 'none' }}>{body}</a>
   ) : (
-    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px 12px' }}>{body}</div>
+    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start', gap: '8px 12px' }}>{body}</div>
   );
 }
 
 export default function ServiceStrip({ t, site, auto, items, tone, ...colours }: Props) {
-  const own: Item[] = (Array.isArray(items) ? items : []).flatMap((x, i) => (x && x.title ? [{ key: `own-${i}`, icon: isIcon(x.icon) ? x.icon : 'check', title: x.title, text: x.text ?? '', href: x.href || undefined }] : []));
+  const own: Item[] = (Array.isArray(items) ? items : []).flatMap((x, i) => (x && (x.title || x.text) ? [{ key: `own-${i}`, icon: isIcon(x.icon) ? x.icon : 'check', title: x.title ?? '', text: x.text ?? '', href: x.href || undefined }] : []));
   const list = [...(auto === 'hide' ? [] : facts(t, site)), ...own];
   if (!list.length) return null;
+  const across = list.length === 6 ? 3 : 4;
   return (
     <section aria-label={t('service.label') || undefined} style={{ padding: 'var(--uk-space-6) 0', background: tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', borderTop: '1px solid var(--uk-color-line)', ...sectionColours(colours) }}>
       <Container>
-        <ul style={{ display: 'grid', gridTemplateColumns: list.length === 4 ? 'repeat(auto-fit, minmax(min(50% - 8px, max(220px, (928px - 100%) * 999)), 1fr))' : 'repeat(auto-fit, minmax(min(220px, calc(50% - 8px)), 1fr))', gap: 'var(--uk-space-5) var(--uk-space-4)', margin: 0, padding: 0, listStyle: 'none' }}>
+        <ul style={{ display: 'grid', gridTemplateColumns: list.length === 4 ? 'repeat(auto-fit, minmax(min(50% - 8px, max(220px, (928px - 100%) * 999)), 1fr))' : list.length > 5 ? `repeat(auto-fill, minmax(max(min(50% - 8px, max(220px, (${across === 3 ? 720 : 928}px - 100%) * 999)), (100% - ${(across - 1) * 16}px) / ${across}), 1fr))` : 'repeat(auto-fit, minmax(min(220px, calc(50% - 8px)), 1fr))', gap: 'var(--uk-space-5) var(--uk-space-4)', margin: 0, padding: 0, listStyle: 'none' }}>
           {list.map((item) => <li key={item.key}><Entry item={item} /></li>)}
         </ul>
       </Container>

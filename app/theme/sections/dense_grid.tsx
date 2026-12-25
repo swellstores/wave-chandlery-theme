@@ -97,7 +97,7 @@ type Props = {
   t: Translate; site?: SiteInfo;
   eyebrow?: string; heading?: string; link_label?: string; link_href?: string; products?: ProductList | null;
   layout?: string; columns?: string; filters?: string; show_sort?: string; show_count?: string; search_box?: string; tone?: string;
-  promo_heading?: string; promo_text?: string; promo_image?: { url: string; alt?: string } | null; promo_link_label?: string; promo_href?: string; promo_position?: string;
+  promo_heading?: string; promo_text?: string; promo_image?: { url: string; alt?: string; focal?: { x: number; y: number } } | null; promo_link_label?: string; promo_href?: string; promo_position?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
@@ -190,7 +190,7 @@ function Photo({ p, t, sizes, priority, look, className }: { p: ProductData; t: 
       <span className="uk-media" style={{ display: 'grid', aspectRatio: '1 / 1', background: 'var(--uk-color-surface)' }}>
         {p.image ? <Image image={p.image} alt="" sizes={sizes} priority={priority} /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={40} /></span>}
         {second ? <span className="uk-card-alt"><Image image={second} alt="" sizes={sizes} /></span> : null}
-        {sold && t('product.sold_out') ? <span className="uk-card-badges"><Badge>{t('product.sold_out')}</Badge></span> : sale ? <span className="uk-card-badges"><span className="uk-badge" style={{ background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)' }}><bdi>{sale}</bdi></span></span> : null}
+        {sold && t('product.sold_out') ? <span className="uk-card-badges"><Badge>{t('product.sold_out')}</Badge></span> : sale ? <span className="uk-card-badges"><span className="uk-badge" style={{ background: 'var(--uk-color-sale-price, var(--uk-color-sale))', color: 'var(--uk-color-bg)' }}><bdi>{sale}</bdi></span></span> : null}
       </span>
     </a>
   );
@@ -327,13 +327,13 @@ function ViewSwitch({ id, t, list }: { id: string; t: Translate; list: boolean }
 
 // A merchant's tile among the products (a deal, a department, a guide): its image (or the theme's placeholder art), its
 // heading and text, and a link over the whole tile. One grid cell, after the chosen product on the list's first page.
-function PromoTile({ heading, text, image, label, href }: { heading: string; text?: string; image?: { url: string; alt?: string } | null; label?: string; href?: string }) {
+function PromoTile({ heading, text, image, label, href }: { heading: string; text?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } } | null; label?: string; href?: string }) {
   const body = (
     <>
       <span className="uk-media" style={{ display: 'grid', aspectRatio: '1 / 1' }}>
-        {image?.url ? <Image src={image.url} alt={image.alt ?? ''} sizes="(max-width: 600px) 50vw, 220px" /> : <Icon name="sparkle" size={40} />}
+        {image?.url ? <Image src={image.url} focal={image.focal} alt={image.alt ?? ''} sizes="(max-width: 600px) 50vw, 220px" /> : <Icon name="sparkle" size={40} />}
       </span>
-      <span style={{ display: 'grid', gap: 4, padding: '2px 2px 4px' }}>
+      <span style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 4, padding: '2px 2px 4px', overflowWrap: 'anywhere' }}>
         <span style={{ fontSize: 'var(--uk-text-md)', fontWeight: 700, lineHeight: 1.25, color: 'var(--uk-color-heading)' }}>{heading}</span>
         {text ? <span style={{ fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{text}</span> : null}
         {label && href ? <span className="uk-link" style={{ justifySelf: 'start', marginTop: 4 }}>{label}</span> : null}
@@ -473,7 +473,7 @@ export default function DenseGrid(p: Props) {
     </div>
   );
   return (
-    <section id={main ? anchor : undefined} style={{ padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-5)'} 0 var(--uk-section-sm)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} style={{ padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-5)'} 0 var(--uk-section-sm)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p), '--uk-color-highlight': p.background_colour ? 'var(--uk-color-ink)' : undefined, '--uk-color-success': p.background_colour ? 'var(--uk-color-ink)' : undefined }}>
       <Container>
         {search ? (
           <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-3)', marginBottom: 'var(--uk-space-6)' }}>
@@ -483,7 +483,7 @@ export default function DenseGrid(p: Props) {
         ) : null}
         {head ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', columnGap: 24, rowGap: 8, marginBottom: 'var(--uk-space-5)' }}>
-            <div>
+            <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
               {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
               {p.heading ? <Heading level={2} size="md">{p.heading}</Heading> : null}
             </div>

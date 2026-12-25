@@ -61,7 +61,7 @@ export const schema = {
   ],
 } as const;
 
-type Promo = { item?: string; image?: { url: string; alt?: string } | null; heading?: string; text?: string; link_label?: string; link_href?: string };
+type Promo = { item?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } } | null; heading?: string; text?: string; link_label?: string; link_href?: string };
 type Props = {
   t: Translate; site?: SiteInfo; menu?: MenuData | null; promos?: Promo[];
   background_colour?: string; text_colour?: string; accent_colour?: string;
@@ -132,7 +132,7 @@ function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Tra
             <div style={{ flex: '1 1 240px', maxWidth: 360, display: 'grid', alignContent: 'start', gap: 10 }}>
               {tile.image?.url ? (
                 <div className="uk-media" style={{ aspectRatio: '4 / 3' }}>
-                  <Image src={tile.image.url} alt={tile.image.alt ?? ''} sizes="360px" />
+                  <Image src={tile.image.url} focal={tile.image.focal} alt={tile.image.alt ?? ''} sizes="360px" />
                 </div>
               ) : null}
               {tile.heading ? <p style={{ margin: 0, fontWeight: 700, fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-heading)' }}>{tile.heading}</p> : null}
