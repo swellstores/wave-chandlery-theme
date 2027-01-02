@@ -4,7 +4,8 @@ import type { SiteInfo, Translate } from 'ui-kit';
 // A strip of store services, from the store's own data so a new store shows true facts at once: secure checkout (when
 // it takes payments; methods are never named in words, only as logos where a theme shows them), its refund policy
 // (when it has one), how to reach it (its support phone, else email)
-// and where it ships (its shipping countries). Each fact appears only when Swell holds it. The merchant's own items
+// and where it ships (its shipping countries). Each fact appears only when Swell holds it, and while
+// the site has nothing to sell (site.shop false) only how to reach it does. The merchant's own items
 // follow (an icon, a heading, a line and a link), or stand alone with Store facts off. Four across on wide screens
 // (five items stand in one row, six as three and three), two on a phone, where each item's icon sits above its words.
 // Nothing without an item.
@@ -45,17 +46,18 @@ function facts(t: Translate, site: SiteInfo | undefined): Item[] {
   const store = site?.store;
   if (!store || store.missing) return [];
   const out: Item[] = [];
+  const shop = site?.shop !== false;
   const pays = Array.isArray(store.payment_methods) && store.payment_methods.some((m) => m && typeof m.id === 'string');
-  if (pays && t('service.secure')) out.push({ key: 'secure', icon: 'shield', title: t('service.secure'), text: t('service.secure_text') });
+  if (shop && pays && t('service.secure')) out.push({ key: 'secure', icon: 'shield', title: t('service.secure'), text: t('service.secure_text') });
   const refund = (Array.isArray(store.policies) ? store.policies : []).find((x) => x && x.id === 'refund');
-  if (refund && t('service.returns')) out.push({ key: 'returns', icon: 'return', title: t('service.returns'), text: t('service.returns_link'), href: refund.url });
+  if (shop && refund && t('service.returns')) out.push({ key: 'returns', icon: 'return', title: t('service.returns'), text: t('service.returns_link'), href: refund.url });
   const phone = typeof store.support_phone === 'string' ? store.support_phone.trim() : '';
   const email = typeof store.support_email === 'string' ? store.support_email.trim() : '';
   if ((phone || email) && t('service.questions')) {
     out.push({ key: 'contact', icon: phone ? 'phone' : 'mail', title: t('service.questions'), text: phone || email, href: phone ? telHref(phone) : `mailto:${email}` });
   }
   const countries = Array.isArray(store.countries) ? store.countries.filter((c) => typeof c === 'string' && c) : [];
-  if (countries.length && t('service.shipping')) {
+  if (shop && countries.length && t('service.shipping')) {
     out.push({
       key: 'shipping', icon: 'truck', title: t('service.shipping'),
       text: countries.length === 1 ? t('service.ships_within', { country: countryNames(site?.locale)(countries[0]) }) : t('service.ships_to', { count: countries.length }),

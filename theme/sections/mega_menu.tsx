@@ -19,6 +19,9 @@ import type { MenuData, MenuItem, SiteInfo, Translate } from 'ui-kit';
 // With a mouse, a panel also opens while the pointer rests on its item (after a short pause, so sweeping across the row
 // opens nothing) and stays open over the panel; a panel opened by a click stays until another opens. Browsers without
 // ::details-content open panels by click only, as touch screens and keyboards do everywhere.
+// A button of the merchant's ends the first row ("Get a demo"). Beside a cart it gives way under 901 px and ends the menu
+// row instead. A site with nothing to sell (site.shop false) has no search box, cart or "Shop all" links; its button stays
+// on phones, and a menu short enough (beside) comes up into the first row, where the search box was, from 901 or 1200 px wide.
 export const styles = `
 &:has(.ch-sticky) { position: sticky; top: 0; z-index: 50; }
 &:has(.ch-sticky) [id="main-content"] { scroll-margin-top: 999999px; }
@@ -33,6 +36,15 @@ export const styles = `
     & .ch-top:hover > summary svg { transform: rotate(180deg); }
     & .ch-top > summary:hover .ch-top-text { color: var(--uk-color-accent-text, var(--uk-color-accent)) !important; }
   }
+}
+& .ch-beside { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; }
+@media (max-width: 900px) {
+  & .ch-beside { grid-template-columns: minmax(0, 1fr) auto; }
+  & .ch-beside > nav { order: 1; grid-column: 1 / -1; margin-inline: calc(var(--uk-gutter) * -1); padding-inline: var(--uk-gutter); border-top: 1px solid var(--uk-color-line); }
+}
+@media (max-width: 1199px) {
+  & .ch-beside-lg { grid-template-columns: minmax(0, 1fr) auto; }
+  & .ch-beside-lg > nav { order: 1; grid-column: 1 / -1; margin-inline: calc(var(--uk-gutter) * -1); padding-inline: var(--uk-gutter); border-top: 1px solid var(--uk-color-line); }
 }
 @media (prefers-reduced-motion: reduce) {
   & .ch-top > summary svg { transition: none; }
@@ -55,6 +67,8 @@ export const schema = {
       ],
       default: [],
     },
+    { id: 'button_label', type: 'text', label: 'Button label' },
+    { id: 'button_href', type: 'url', label: 'Button link' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },
     { id: 'accent_colour', type: 'color', label: 'Accent color' },
@@ -63,13 +77,18 @@ export const schema = {
 
 type Promo = { item?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } } | null; heading?: string; text?: string; link_label?: string; link_href?: string };
 type Props = {
-  t: Translate; site?: SiteInfo; menu?: MenuData | null; promos?: Promo[];
+  t: Translate; site?: SiteInfo; menu?: MenuData | null; promos?: Promo[]; button_label?: string; button_href?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
 const named = (i: MenuItem | null | undefined): i is MenuItem => !!i && typeof i.name === 'string' && i.name !== '';
 const kids = (i: MenuItem) => (Array.isArray(i.items) ? i.items.filter(named) : []);
 const key = (s: string | undefined) => (s ?? '').trim().toLowerCase();
+const isShop = (url: string) => /^(\/[a-z]{2}(-[a-z]{2,4})?)?\/(products|categories)([/?#]|$)/i.test(url);
+
+// A text's width in em, a little generously: a full-width character (CJK, an emoji) 1.25, a capital .72, any other .55.
+const ems = (s: string) => [...s].reduce((w, c) => w + (/[\u1100-\u115f\u2e80-\uffe6\u{1f000}-\u{3fffd}]/u.test(c) ? 1.25 : /\p{Lu}/u.test(c) ? 0.72 : 0.55), 0);
+const BUTTON_MAX = 260; // the button's widest: a longer label takes two lines
 
 // A menu link (a heading or column without a URL is text), opening in a new tab when the merchant set it to.
 function Link({ item, strong = false }: { item: MenuItem; strong?: boolean }) {
@@ -95,7 +114,7 @@ function TopText({ item, open = false }: { item: MenuItem; open?: boolean }) {
   );
 }
 
-function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Translate }) {
+function Panel({ item, promo, shop, t }: { item: MenuItem; promo: Promo | null; shop: boolean; t: Translate }) {
   const children = kids(item);
   const leaves = children.filter((c) => !kids(c).length);
   const groups = children.filter((c) => kids(c).length);
@@ -103,13 +122,14 @@ function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Tra
   const to = { all: safeUrl(item.url ?? undefined), tile: safeUrl(tile?.link_href) };
   // "Shop all Cable"; "Shop all" for an item whose name the words already say (Shop)
   const every = t('mega.shop_all', { name: '' }).trim();
-  const all = ` ${every} `.toLowerCase().includes(` ${item.name.toLowerCase()} `) ? every : t('mega.shop_all', { name: item.name });
+  // without a shop, the item's own page under its own name, unless it's a shop page
+  const all = !shop ? (to.all && !isShop(to.all) ? item.name : '') : !t('mega.shop_all') ? '' : ` ${every} `.toLowerCase().includes(` ${item.name.toLowerCase()} `) ? every : t('mega.shop_all', { name: item.name });
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: '100%', zIndex: 40, maxHeight: 'min(72vh, 640px)', overflowY: 'auto', background: 'var(--uk-color-surface)', borderTop: '1px solid var(--uk-color-line)', borderBottom: '2px solid var(--uk-color-line-strong)' }}>
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--uk-space-6)', padding: 'var(--uk-space-5) 0 var(--uk-space-6)' }}>
           <div style={{ flex: '999 1 420px', display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 180px), 1fr))', alignContent: 'start', gap: '20px 32px' }}>
-            {to.all && t('mega.shop_all') ? (
+            {to.all && all ? (
               <p style={{ gridColumn: '1 / -1', margin: 0 }}>
                 <a className="uk-link" href={to.all}>{all}</a>
               </p>
@@ -146,14 +166,18 @@ function Panel({ item, promo, t }: { item: MenuItem; promo: Promo | null; t: Tra
   );
 }
 
-export default function MegaMenu({ t, site, menu, promos, ...colours }: Props) {
+export default function MegaMenu({ t, site, menu, promos, button_label, button_href, ...colours }: Props) {
   const group = useId().replace(/[^\w-]/g, '');
   // the theme setting (on unless set to false; without theme settings in the site data, on)
   const sticky = site?.theme_settings?.sticky_header !== false;
   const name = site?.store.name ?? '';
   const logo = site?.brand.logo ?? null;
   const width = site?.brand.logo_width ?? null;
-  const account = site?.store.accounts !== 'disabled';
+  // the site has nothing to sell yet: the account only where customers have something in it (Store access, plans) or are signed in
+  const shop = site?.shop !== false;
+  const account = site?.store.accounts !== 'disabled' && (shop || site?.plans === true || !!site?.store_access || site?.shopper?.signed_in === true);
+  const label = typeof button_label === 'string' ? button_label.trim() : '';
+  const action = { url: label ? safeUrl(button_href) : undefined };
   const items = menu && Array.isArray(menu.items) ? menu.items.filter(named) : [];
   const tiles = Array.isArray(promos) ? promos : [];
   const notice = site?.notice;
@@ -165,13 +189,56 @@ export default function MegaMenu({ t, site, menu, promos, ...colours }: Props) {
     w: logo.width && logo.height ? (width ?? Math.round((36 * logo.width) / logo.height)) : undefined,
     h: logo.width && logo.height ? (width ? Math.round((width * logo.height) / logo.width) : 36) : undefined,
   } : null;
+  // what the first row holds without the search box and cart: the logo, the menu, the account link, the button and two gaps.
+  // The gutters leave it 805 px of a 901 px window and 1104 px of a 1200 px one
+  const room = { logo: logo ? Math.min(Math.max(mark?.w ?? width ?? 240, 96), 240) : Math.min(ems(name) * 22, 440), account: account ? 44 : 0, button: action.url ? Math.min(ems(label) * 14 + 40, BUTTON_MAX) + 8 : 0 };
+  const links = items.reduce((w, i) => w + ems(i.name) * 14 + 32 + (kids(i).length ? 20 : 0), -32);
+  const needs = room.logo + links + room.account + room.button + 64;
+  const beside = shop || !items.length || !(logo || name) || needs > 1104 ? undefined : needs > 805 ? 'ch-beside ch-beside-lg' : 'ch-beside';
+  const wraps = !shop && !logo; // the store's name as the logo, with no search box needing the room: on two lines before it is cut
+  const button = action.url ? (
+    <a
+      href={action.url} className={`uk-button uk-button--primary${shop ? ' uk-hide-sm' : ''}`}
+      // on a phone, what the logo (a name in its smaller type) and the account link leave it: a longer label takes two lines
+      style={{ flex: 'none', width: 'max-content', maxWidth: `min(${BUTTON_MAX}px, max(114px, 100vw - ${Math.ceil((logo ? room.logo : ems(name) * 19) + room.account + 70)}px))`, minHeight: 44, marginInlineStart: 8, padding: '6px clamp(12px, 3.4vw, 20px)', borderRadius: 'var(--uk-radius-sm)', lineHeight: 1.2, textAlign: 'center', whiteSpace: 'normal' }}
+    >
+      <span style={{ display: '-webkit-box', WebkitBoxOrient: 'vertical', WebkitLineClamp: 2, overflow: 'hidden', overflowWrap: 'anywhere', textWrap: 'balance' }}>{label}</span>
+    </a>
+  ) : null;
+  const inMenu = !!button && shop;
+  const list = (
+    <ul className="ch-nav" style={{ display: 'flex', gap: 'clamp(4px, 1.5vw, 12px)', margin: '0 -10px', padding: '2px 0', listStyle: 'none', overflowX: 'auto', scrollbarWidth: 'thin' }}>
+      {items.map((item, i) => {
+        const promo = tiles.find((p) => p && key(p.item) && key(p.item) === key(item.name)) ?? null;
+        const to = { href: safeUrl(item.url ?? undefined) };
+        return (
+          <li key={i} style={{ flex: 'none' }}>
+            {kids(item).length ? (
+              <details className="uk-nav-dropdown ch-top" name={group} style={{ position: 'static' }}>
+                <summary style={{ display: 'block' }}><TopText item={item} open /></summary>
+                <Panel item={item} promo={promo} shop={shop} t={t} />
+              </details>
+            ) : to.href ? (
+              <a href={to.href} aria-current={item.current ? 'page' : undefined} target={item.target ?? undefined} rel={item.target ? 'noopener' : undefined} style={{ display: 'block', textDecoration: 'none' }}><TopText item={item} /></a>
+            ) : <TopText item={item} />}
+          </li>
+        );
+      })}
+      {inMenu ? (
+        <li className="uk-only-sm" style={{ flex: 'none', display: 'flex', alignItems: 'center', minHeight: 44, marginInlineStart: 'auto', paddingInline: 10 }}>
+          <a href={action.url} className="uk-button uk-button--primary" style={{ minHeight: 36, padding: '0 14px', borderRadius: 'var(--uk-radius-sm)', whiteSpace: 'nowrap' }}>{label}</a>
+        </li>
+      ) : null}
+    </ul>
+  );
+  const navLabel = t('navigation.menu') || menu?.name || 'Menu';
   return (
     <>
       <header className={sticky ? 'ch-sticky uk-header-sticky' : undefined} style={{ position: sticky ? 'sticky' : undefined, top: sticky ? 0 : undefined, zIndex: sticky ? 50 : undefined, background: 'var(--uk-color-bg)', borderBottom: '1px solid var(--uk-color-line)', ...sectionColours(colours) }}>
         <Container>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 'clamp(10px, 2.5vw, 32px)', minHeight: 68 }}>
+          <div className={beside} style={{ display: beside ? undefined : 'flex', alignItems: 'center', gap: beside ? '0 clamp(10px, 2.5vw, 32px)' : 'clamp(10px, 2.5vw, 32px)', minHeight: 68 }}>
             {logo || name ? (
-              <a href="/" style={{ flex: '0 1 auto', minWidth: 'min(96px, 30vw)', maxWidth: 240, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(19px, 4.6vw, 22px)', fontWeight: 800, letterSpacing: '-.01em', color: 'var(--uk-color-heading)', textDecoration: 'none' }}>
+              <a href="/" style={{ flex: '0 1 auto', justifySelf: beside ? 'start' : undefined, minWidth: wraps ? 0 : 'min(96px, 30vw)', maxWidth: wraps ? 440 : 240, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: wraps ? 'normal' : 'nowrap', display: wraps ? '-webkit-box' : undefined, WebkitBoxOrient: wraps ? 'vertical' : undefined, WebkitLineClamp: wraps ? 2 : undefined, lineHeight: wraps ? 1.2 : undefined, textWrap: wraps ? 'balance' : undefined, overflowWrap: wraps ? 'anywhere' : undefined, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(19px, 4.6vw, 22px)', fontWeight: 800, letterSpacing: '-.01em', color: 'var(--uk-color-heading)', textDecoration: 'none' }}>
                 {logo && mark ? (
                   <img
                     src={mark.src}
@@ -183,48 +250,35 @@ export default function MegaMenu({ t, site, menu, promos, ...colours }: Props) {
                 ) : name}
               </a>
             ) : null}
-            <form action="/search" role="search" aria-label={searchLabel} style={{ flex: '1 1 auto', display: 'flex', justifyContent: 'flex-end', maxWidth: 760, marginInlineStart: 'auto' }}>
-              <span className="uk-hide-sm" style={{ flex: 1, display: 'flex' }}>
-                <input
-                  className="uk-input" type="search" name="q" aria-label={t('search.field') || searchLabel} placeholder={t('search.field') || undefined} data-site-suggest=""
-                  style={{ minHeight: 44, padding: '0 14px', borderInlineEnd: 0, borderRadius: 0, borderStartStartRadius: 'var(--uk-radius-sm)', borderEndStartRadius: 'var(--uk-radius-sm)' }}
-                />
-              </span>
-              <button type="submit" aria-label={searchLabel} className="uk-button uk-button--primary" style={{ flex: 'none', minHeight: 44, width: 48, padding: 0, borderRadius: 'var(--uk-radius-sm)' }}>
-                <Icon name="search" size={20} />
-              </button>
-            </form>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 4, flex: 'none' }}>
+            {beside ? <nav aria-label={navLabel} style={{ minWidth: 0 }}>{list}</nav> : null}
+            {shop ? (
+              <form action="/search" role="search" aria-label={searchLabel} style={{ flex: '1 1 auto', display: 'flex', justifyContent: 'flex-end', maxWidth: 760, marginInlineStart: 'auto' }}>
+                <span className="uk-hide-sm" style={{ flex: 1, display: 'flex' }}>
+                  <input
+                    className="uk-input" type="search" name="q" aria-label={t('search.field') || searchLabel} placeholder={t('search.field') || undefined} data-site-suggest=""
+                    style={{ minHeight: 44, padding: '0 14px', borderInlineEnd: 0, borderRadius: 0, borderStartStartRadius: 'var(--uk-radius-sm)', borderEndStartRadius: 'var(--uk-radius-sm)' }}
+                  />
+                </span>
+                <button type="submit" aria-label={searchLabel} className="uk-button uk-button--primary" style={{ flex: 'none', minHeight: 44, width: 48, padding: 0, borderRadius: 'var(--uk-radius-sm)' }}>
+                  <Icon name="search" size={20} />
+                </button>
+              </form>
+            ) : null}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 4, flex: 'none', minHeight: beside ? 68 : undefined, marginInlineStart: shop ? undefined : 'auto' }}>
               {account ? (
                 <a href="/account" aria-label={t('account.title') || 'Account'} style={{ display: 'inline-grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-sm)', color: 'var(--uk-color-ink)' }}>
                   <Icon name="user" size={22} />
                 </a>
               ) : null}
-              <CartLink label={t('cart.title')} />
+              {shop ? <CartLink label={t('cart.title')} /> : null}
+              {button}
             </div>
           </div>
         </Container>
-        {items.length ? (
-          <nav aria-label={t('navigation.menu') || menu?.name || 'Menu'} style={{ borderTop: '1px solid var(--uk-color-line)' }}>
+        {!beside && (items.length || inMenu) ? (
+          <nav className={items.length ? undefined : 'uk-only-sm'} aria-label={navLabel} style={{ borderTop: '1px solid var(--uk-color-line)' }}>
             <Container>
-              <ul className="ch-nav" style={{ display: 'flex', gap: 'clamp(4px, 1.5vw, 12px)', margin: '0 -10px', padding: '2px 0', listStyle: 'none', overflowX: 'auto', scrollbarWidth: 'thin' }}>
-                {items.map((item, i) => {
-                  const promo = tiles.find((p) => p && key(p.item) && key(p.item) === key(item.name)) ?? null;
-                  const to = { href: safeUrl(item.url ?? undefined) };
-                  return (
-                    <li key={i} style={{ flex: 'none' }}>
-                      {kids(item).length ? (
-                        <details className="uk-nav-dropdown ch-top" name={group} style={{ position: 'static' }}>
-                          <summary style={{ display: 'block' }}><TopText item={item} open /></summary>
-                          <Panel item={item} promo={promo} t={t} />
-                        </details>
-                      ) : to.href ? (
-                        <a href={to.href} aria-current={item.current ? 'page' : undefined} target={item.target ?? undefined} rel={item.target ? 'noopener' : undefined} style={{ display: 'block', textDecoration: 'none' }}><TopText item={item} /></a>
-                      ) : <TopText item={item} />}
-                    </li>
-                  );
-                })}
-              </ul>
+              {list}
             </Container>
           </nav>
         ) : null}
